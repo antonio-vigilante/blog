@@ -16,9 +16,7 @@ translation:
      Ieri ho fatto un intervento alla Webfest dell'Università di Malta dedicata a Ivan Illich. Questa è la sintesi, generata in inglese dall'IA della piattaforma Zoom (sì, la cosa fa riflettere), del mio intervento in italiano.
 ---
 
-Yesterday I gave a talk at the University of Malta's Webfest dedicated to Ivan Illich. This is the summary of my talk (given in Italian), generated in English by the Zoom platform's AI (yes, that is food for thought).
-
-### Language, Technology, and the Enclosure of the Commons — Antonio Vigilante's Presentation
+*Yesterday I gave a talk at the University of Malta's Webfest dedicated to Ivan Illich. This is the summary of my talk (given in Italian), generated in English by the Zoom platform's AI (yes, that is food for thought).*
 
 Antonio Vigilante began by reflecting on Illich's [last public intervention in Italy](https://camminardomandando.com/ivan-iilich/testi-di-ivan-illich/) — a talk at the Scuola di Pace in Lucca on 2 October 2002, two months before his death. Despite the theme of peace, Illich spoke primarily about communication, stating: "Communication has crossed a threshold beyond which it has become inhuman" — disincarnated, severed from the body.
 
@@ -36,9 +34,7 @@ Vigilante concluded by pointing to convivial computing as a living Illichian leg
 
 <!-- translation -->
 
-Ieri ho fatto un intervento alla Webfest dell'Università di Malta dedicata a Ivan Illich. Questa è la sintesi, generata in inglese dall'IA della piattaforma Zoom (sì, la cosa fa riflettere), del mio intervento in italiano. Qui sotto la sua traduzione italiana.
-
-### Linguaggio, tecnologia e recinzione dei beni comuni — l'intervento di Antonio Vigilante
+*Ieri ho fatto un intervento alla Webfest dell'Università di Malta dedicata a Ivan Illich. Questa è la sintesi, generata in inglese dall'IA della piattaforma Zoom (sì, la cosa fa riflettere), del mio intervento in italiano. Qui sotto la sua traduzione italiana.*
 
 Antonio Vigilante ha cominciato riflettendo sull'[ultimo intervento pubblico di Illich in Italia](https://camminardomandando.com/ivan-iilich/testi-di-ivan-illich/) — una conferenza alla Scuola di Pace di Lucca il 2 ottobre 2002, due mesi prima della sua morte. Nonostante il tema fosse la pace, Illich parlò soprattutto della comunicazione, affermando: «La comunicazione ha superato una soglia oltre la quale è diventata disumana» — disincarnata, separata dal corpo.
 
