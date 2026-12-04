@@ -1,0 +1,27 @@
+---
+/**
+ * Etichetta dell'interfaccia tradotta.
+ * Se è indicata `altLang` (post con traduzione), rende entrambe le versioni:
+ * quella visibile dipende dalla scheda di lingua attiva.
+ */
+import { UI, type Lang, type UIKey } from "@/utils/i18n";
+
+export interface Props {
+  k: UIKey;
+  lang?: Lang;
+  altLang?: Lang;
+}
+
+const { k, lang = "it", altLang } = Astro.props;
+---
+
+{
+  altLang ? (
+    <>
+      <span data-pane="primary">{UI[lang][k]}</span>
+      <span data-pane="translation" lang={altLang}>{UI[altLang][k]}</span>
+    </>
+  ) : (
+    UI[lang][k]
+  )
+}

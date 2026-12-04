@@ -169,3 +169,37 @@ li:nth-of-type(4n+4) .nav-link .nav-label::before {
   text-decoration: underline;
 }
 
+
+/* ========== Post bilingui: schede di lingua ========== */
+[data-active-pane="primary"] [data-pane="translation"],
+[data-active-pane="translation"] [data-pane="primary"] {
+  display: none !important;
+}
+
+.lang-tabs {
+  display: flex;
+  gap: 0.25rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.lang-tabs button {
+  padding: 0.35rem 0.9rem;
+  font-size: 0.875rem;
+  font-family: var(--font-inter);
+  opacity: 0.6;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+  cursor: pointer;
+}
+
+.lang-tabs button:hover {
+  opacity: 0.9;
+}
+
+[data-active-pane="primary"] .lang-tabs [data-lang-tab="primary"],
+[data-active-pane="translation"] .lang-tabs [data-lang-tab="translation"] {
+  opacity: 1;
+  font-weight: 600;
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}

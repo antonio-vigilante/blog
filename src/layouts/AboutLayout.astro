@@ -2,15 +2,24 @@
 import Footer from "@/components/Footer.astro";
 import Layout from "./Layout.astro";
 import { SITE } from "@/config";
+import LangTabs from "@/components/LangTabs.astro";
+import { otherLang, type Lang } from "@/utils/i18n";
 
 export interface Props {
   frontmatter: {
     title: string;
     description?: string;
+    lang?: Lang;
+    translation?: { title: string; description?: string };
+    hasTranslation?: boolean; // impostato da remarkTranslation
   };
 }
 
 const { frontmatter } = Astro.props;
+
+const lang: Lang = frontmatter.lang === "en" ? "en" : "it";
+const altLang = frontmatter.hasTranslation ? otherLang(lang) : undefined;
+const translationTitle = frontmatter.translation?.title ?? frontmatter.title;
 
 const personStructuredData = {
   "@context": "https://schema.org",
@@ -27,7 +36,11 @@ const personStructuredData = {
 };
 ---
 
-<Layout title={`${frontmatter.title} | ${SITE.title}`}>
+<Layout
+  title={`${frontmatter.title} | ${SITE.title}`}
+  description={frontmatter.description}
+  {lang}
+>
   <Fragment slot="head">
     <script
       type="application/ld+json"
@@ -35,9 +48,30 @@ const personStructuredData = {
       set:html={JSON.stringify(personStructuredData)}
     />
   </Fragment>
-  <main id="main-content" class="pt-10">
+  <main
+    id="main-content"
+    class="pt-10"
+    data-active-pane="primary"
+    data-lang-primary={altLang ? lang : undefined}
+    data-lang-translation={altLang}
+  >
+    {altLang && <LangTabs part="script" />}
     <section id="about" class="app-prose mb-28 max-w-app prose-img:border-0">
-      <h1 class="text-2xl tracking-wider sm:text-3xl">{frontmatter.title}</h1>
+      <h1 class="text-2xl tracking-wider sm:text-3xl">
+        {
+          altLang ? (
+            <>
+              <span data-pane="primary">{frontmatter.title}</span>
+              <span data-pane="translation" lang={altLang}>
+                {translationTitle}
+              </span>
+            </>
+          ) : (
+            frontmatter.title
+          )
+        }
+      </h1>
+      {altLang && <LangTabs part="tabs" {lang} {altLang} class="not-prose mb-6" />}
       <slot />
     </section>
   </main>

@@ -1,6 +1,15 @@
 ---
 import { SHARE_LINKS } from "@/constants";
 import LinkButton from "./LinkButton.astro";
+import Tr from "./Tr.astro";
+import type { Lang } from "@/utils/i18n";
+
+export interface Props {
+  lang?: Lang;
+  altLang?: Lang;
+}
+
+const { lang, altLang } = Astro.props;
 
 const URL = Astro.url;
 ---
@@ -8,7 +17,7 @@ const URL = Astro.url;
 {
   SHARE_LINKS.length > 0 && (
     <div class="flex flex-none flex-col items-center justify-center gap-1 md:items-start">
-      <span class="italic">Diffondi il verbo! (Se sei su X, arrangiati.)</span>
+      <span class="italic"><Tr k="share" {lang} {altLang} /></span>
       <div class="text-center">
         {SHARE_LINKS.map(social => (
           <LinkButton

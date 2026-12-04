@@ -16,6 +16,9 @@ import { slugifyStr } from "@/utils/slugify";
 import IconChevronLeft from "@/assets/icons/IconChevronLeft.svg";
 import IconChevronRight from "@/assets/icons/IconChevronRight.svg";
 import { SITE } from "@/config";
+import Tr from "@/components/Tr.astro";
+import LangTabs from "@/components/LangTabs.astro";
+import { otherLang } from "@/utils/i18n";
 
 
 
@@ -37,9 +40,19 @@ const {
   timezone,
   tags,
   hideEditPost,
+  lang,
+  translation,
 } = post.data;
 
-const { Content } = await render(post);
+const { Content, remarkPluginFrontmatter } = await render(post);
+
+/* ========== Lingue ========== */
+// Le schede compaiono solo se nel testo c'è il segnaposto <!-- translation -->
+const hasTranslation = Boolean(remarkPluginFrontmatter?.hasTranslation);
+const altLang = hasTranslation ? otherLang(lang) : undefined;
+const langProps = { lang, altLang };
+const translationTitle = translation?.title ?? title;
+
 
 let ogImageUrl: string | undefined;
 
@@ -69,6 +82,7 @@ const layoutProps = {
   canonicalURL,
   ogImage,
   scrollSmooth: true,
+  lang,
 };
 
 /* ========== Prev/Next Posts ========== */
@@ -97,7 +111,11 @@ const relatedPosts = getRelatedPosts(post, posts);
       { "mt-2 sm:mt-11": !SITE.showBackButton },
     ]}
     data-pagefind-body
+    data-active-pane="primary"
+    data-lang-primary={hasTranslation ? lang : undefined}
+    data-lang-translation={altLang}
   >
+    {hasTranslation && <LangTabs part="script" />}
     {
       tags.length > 0 && (
         <ul class="mb-3 flex flex-wrap gap-1">
@@ -112,13 +130,25 @@ const relatedPosts = getRelatedPosts(post, posts);
       class="inline-block text-2xl font-bold sm:text-3xl"
       style="font-family: var(--font-inter);"
     >
-      {title}
+      {
+        hasTranslation ? (
+          <>
+            <span data-pane="primary">{title}</span>
+            <span data-pane="translation" lang={altLang}>
+              {translationTitle}
+            </span>
+          </>
+        ) : (
+          title
+        )
+      }
     </h1>
     <div class="my-2 flex items-center gap-2">
-      <Datetime {pubDatetime} {modDatetime} {timezone} size="lg" />
+      <Datetime {pubDatetime} {modDatetime} {timezone} size="lg" {...langProps} />
       <span aria-hidden="true" class="max-sm:hidden"></span>
       <EditPost {hideEditPost} {post} class="max-sm:hidden" />
     </div>
+    {altLang && <LangTabs part="tabs" {lang} {altLang} class="mt-6" />}
     <article
       id="article"
       class="app-prose mx-auto mt-8 max-w-app prose-pre:bg-(--shiki-light-bg) dark:prose-pre:bg-(--shiki-dark-bg)"
@@ -129,19 +159,19 @@ const relatedPosts = getRelatedPosts(post, posts);
 
     <hr class="my-8 border-dashed" />
 
-    <AuthorCard />
+    <AuthorCard {...langProps} />
 
     <EditPost class="sm:hidden" {hideEditPost} {post} />
 
-    <BackToTopButton />
+    <BackToTopButton {...langProps} />
 
-    <ShareLinks />
+    <ShareLinks {...langProps} />
 
     {
       relatedPosts.length > 0 && (
         <>
           <hr class="my-8 border-dashed" />
-          <RelatedPosts posts={relatedPosts} />
+          <RelatedPosts posts={relatedPosts} {...langProps} />
         </>
       )
     }
@@ -158,7 +188,7 @@ const relatedPosts = getRelatedPosts(post, posts);
           >
             <IconChevronLeft class="inline-block flex-none rtl:rotate-180" />
             <div>
-              <span>Post precedente</span>
+              <span><Tr k="prevPost" {...langProps} /></span>
               <div class="text-sm" style="color: var(--title); opacity: 0.85;">{prevPost.title}</div>
             </div>
           </a>
@@ -171,7 +201,7 @@ const relatedPosts = getRelatedPosts(post, posts);
             class="flex w-full justify-end gap-1 text-end hover:opacity-75 sm:col-start-2"
           >
             <div>
-              <span>Post seguente</span>
+              <span><Tr k="nextPost" {...langProps} /></span>
               <div class="text-sm" style="color: var(--title); opacity: 0.85;">{nextPost.title}</div>
             </div>
             <IconChevronRight class="inline-block flex-none rtl:rotate-180" />

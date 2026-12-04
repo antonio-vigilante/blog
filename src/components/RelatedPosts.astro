@@ -2,19 +2,23 @@
 import type { CollectionEntry } from "astro:content";
 import { getPath } from "@/utils/getPath";
 import Datetime from "./Datetime.astro";
+import Tr from "./Tr.astro";
+import type { Lang } from "@/utils/i18n";
 
 export interface Props {
   posts: CollectionEntry<"blog">[];
+  lang?: Lang;
+  altLang?: Lang;
 }
 
-const { posts } = Astro.props;
+const { posts, lang, altLang } = Astro.props;
 ---
 
 {
   posts.length > 0 && (
     <div data-pagefind-ignore>
       <h2 class="text-sm font-semibold uppercase tracking-wider text-foreground/50 mb-3">
-        Post correlati
+        <Tr k="relatedPosts" {lang} {altLang} />
       </h2>
       <ul class="grid grid-cols-1 gap-4 sm:grid-cols-2">
         {posts.map(post => (
@@ -30,6 +34,8 @@ const { posts } = Astro.props;
               pubDatetime={post.data.pubDatetime}
               modDatetime={post.data.modDatetime}
               timezone={post.data.timezone}
+              {lang}
+              {altLang}
             />
           </li>
         ))}

@@ -21,6 +21,15 @@ const blog = defineCollection({
       hideEditPost: z.boolean().optional(),
       timezone: z.string().optional(),
       heroImage: z.string().optional(),
+      // Lingua principale del post
+      lang: z.enum(["it", "en"]).default("it"),
+      // Titolo/descrizione della traduzione (testo dopo <!-- translation -->)
+      translation: z
+        .object({
+          title: z.string(),
+          description: z.string().optional(),
+        })
+        .optional(),
     }),
 });
 

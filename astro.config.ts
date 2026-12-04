@@ -4,6 +4,7 @@ import sitemap from "@astrojs/sitemap";
 import tailwindcss from "@tailwindcss/vite";
 import remarkToc from "remark-toc";
 import remarkCollapse from "remark-collapse";
+import remarkTranslation from "./src/utils/remarkTranslation";
 
 import {
   transformerNotationDiff,
@@ -27,6 +28,7 @@ export default defineConfig({
     remarkPlugins: [
       remarkToc,
       [remarkCollapse, { test: "Table of contents" }],
+      remarkTranslation,
     ],
     shikiConfig: {
       themes: { light: "min-light", dark: "night-owl" },

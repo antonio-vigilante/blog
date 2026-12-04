@@ -17,6 +17,7 @@ export interface Props {
   pubDatetime?: Date;
   modDatetime?: Date | null;
   scrollSmooth?: boolean;
+  lang?: string;
 }
 
 const {
@@ -29,6 +30,7 @@ const {
   pubDatetime,
   modDatetime,
   scrollSmooth = false,
+  lang = SITE.lang ?? "it",
 } = Astro.props;
 
 const socialImageURL = new URL(ogImage, Astro.url);
@@ -38,6 +40,7 @@ const structuredData = pubDatetime
       "@context": "https://schema.org",
       "@type": "BlogPosting",
       headline: `${title}`,
+      inLanguage: lang,
       image: `${socialImageURL}`,
       datePublished: pubDatetime.toISOString(),
       ...(modDatetime && { dateModified: modDatetime.toISOString() }),
@@ -63,7 +66,7 @@ const isXML = Astro.url.pathname.endsWith(".xml");
 <!doctype html>
 <html
   dir={SITE.dir}
-  lang={`${SITE.lang ?? "it"}`}
+  lang={lang}
   class={`${scrollSmooth && "scroll-smooth"}`}
 >
   <head>

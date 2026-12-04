@@ -1,0 +1,71 @@
+---
+/**
+ * Schede di lingua per post e pagine con traduzione.
+ *  - part="script": va messo subito dopo l'apertura di <main>, che deve avere
+ *    data-active-pane="primary", data-lang-primary e data-lang-translation.
+ *  - part="tabs": i pulsanti Italiano / English.
+ */
+import { LANG_NAMES, UI, type Lang } from "@/utils/i18n";
+
+export interface Props {
+  part: "script" | "tabs";
+  lang?: Lang;
+  altLang?: Lang;
+  class?: string;
+}
+
+const { part, lang = "it", altLang, class: className = "" } = Astro.props;
+
+// Script delle schede: gira subito dopo l'apertura di <main>, prima che il
+// contenuto venga mostrato, così non c'è il "lampo" della lingua sbagliata.
+// La lingua scelta viene ricordata (localStorage); ?lang=en|it la forza.
+const langTabsScript = `(() => {
+  const main = document.currentScript && document.currentScript.closest("main");
+  if (!main) return;
+  const KEY = "odnikud-lang";
+  const langs = {
+    primary: main.dataset.langPrimary,
+    translation: main.dataset.langTranslation,
+  };
+  const apply = (pane, save) => {
+    main.dataset.activePane = pane;
+    document.documentElement.lang = langs[pane];
+    main.querySelectorAll("[data-lang-tab]").forEach(tab => {
+      tab.setAttribute("aria-selected", String(tab.dataset.langTab === pane));
+    });
+    if (save) {
+      try { localStorage.setItem(KEY, langs[pane]); } catch (e) {}
+    }
+  };
+  let wanted = new URLSearchParams(location.search).get("lang");
+  if (!wanted) {
+    try { wanted = localStorage.getItem(KEY); } catch (e) {}
+  }
+  const initial = wanted === langs.translation ? "translation" : "primary";
+  apply(initial, false);
+  requestAnimationFrame(() => apply(main.dataset.activePane, false));
+  main.addEventListener("click", e => {
+    const tab = e.target.closest && e.target.closest("[data-lang-tab]");
+    if (tab) apply(tab.dataset.langTab, true);
+  });
+})();`;
+---
+
+{part === "script" && <script is:inline data-astro-rerun set:html={langTabsScript} />}
+{
+  part === "tabs" && altLang && (
+    <div
+      role="tablist"
+      aria-label={`${UI[lang].chooseLang} / ${UI[altLang].chooseLang}`}
+      class:list={["lang-tabs", className]}
+      data-pagefind-ignore
+    >
+      <button type="button" role="tab" data-lang-tab="primary" lang={lang}>
+        {LANG_NAMES[lang]}
+      </button>
+      <button type="button" role="tab" data-lang-tab="translation" lang={altLang}>
+        {LANG_NAMES[altLang]}
+      </button>
+    </div>
+  )
+}
