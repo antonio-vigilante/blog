@@ -42,6 +42,19 @@ Formati supportati:
   Video    : mp4  webm  mov  avi  mkv
 
 
+AGGIUNGERE FOTO (anche dal cellulare)
+─────────────────────────────────────
+  1. Apri  https://app.pagescms.org  ed entra con GitHub
+  2. Scegli il repository del blog, poi  Foto → Aggiungi foto
+  3. Carica una o più foto, scrivi la didascalia (facoltativa) e salva
+
+Il sito si aggiorna da solo dopo qualche minuto. Le foto vengono
+ridimensionate automaticamente. Formati: jpg, png, webp (non HEIC).
+
+La maschera si configura nel file .pages.yml. Le foto stanno in
+src/assets/gallery, le schede con data e didascalia in src/data/gallery.
+
+
 PUBBLICARE IL BLOG
 ──────────────────
 Il blog viene pubblicato automaticamente su Cloudflare Pages

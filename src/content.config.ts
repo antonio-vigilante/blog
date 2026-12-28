@@ -38,10 +38,13 @@ export const GALLERY_PATH = "src/data/gallery";
 const gallery = defineCollection({
   loader: glob({ pattern: "**/[^_]*.{md,mdx}", base: "./src/data/gallery" }),
   schema: z.object({
-    title: z.string(),
-    pubDatetime: z.date(),
-    image: z.string().optional(),
-    video: z.string().optional(),
+    // Compilati da Pages CMS (.pages.yml): i campi vuoti possono essere null
+    images: z.array(z.string()).nullish(),
+    video: z.string().nullish(),
+    caption: z.string().nullish(),
+    pubDatetime: z.coerce.date(),
+    // Facoltativi: solo le schede con un titolo hanno una pagina propria
+    title: z.string().optional(),
     description: z.string().optional(),
     location: z.string().optional(),
     tags: z.array(z.string()).default([]),

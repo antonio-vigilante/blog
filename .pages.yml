@@ -1,0 +1,64 @@
+# Configurazione di Pages CMS (https://app.pagescms.org)
+media:
+  - name: foto
+    label: Foto
+    input: src/assets/gallery
+    output: /src/assets/gallery
+    extensions: [jpg, jpeg, png, webp]
+    rename: random
+  - name: video
+    label: Video
+    input: public/images/gallery
+    output: /images/gallery
+    extensions: [mp4, webm, mov]
+    rename: random
+    # Cloudflare Pages non accetta file oltre i 25 MB
+    maxsize: 24MB
+
+content:
+  - name: gallery
+    label: Foto
+    type: collection
+    path: src/data/gallery
+    filename: "{year}-{month}-{day}-{hour}{minute}{second}.md"
+    create:
+      label: Aggiungi foto
+    view:
+      fields: [images, caption, pubDatetime]
+      primary: caption
+      sort: [pubDatetime]
+      search: [caption]
+      default:
+        sort: pubDatetime
+        order: desc
+    fields:
+      - name: images
+        label: Foto
+        description: Una o più foto. La didascalia vale per tutte.
+        type: image
+        options:
+          media: foto
+          multiple: true
+      - name: caption
+        label: Didascalia
+        description: "Facoltativa. Per il corsivo: *testo*"
+        type: text
+      - name: pubDatetime
+        label: Data
+        description: Stabilisce l'ordine nella pagina. Le più recenti vengono prima.
+        type: date
+        required: true
+        options:
+          time: true
+          timezone: Europe/Rome
+      - name: video
+        label: Video
+        description: Facoltativo, al posto delle foto. Massimo 24 MB.
+        type: file
+        options:
+          media: video
+
+settings:
+  content:
+    # Conserva i campi non presenti nella maschera (title, location, tags...)
+    merge: true

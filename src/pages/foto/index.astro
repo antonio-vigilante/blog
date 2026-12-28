@@ -1,37 +1,36 @@
 ---
-import fs from "node:fs";
-import path from "node:path";
 import Layout from "@/layouts/Layout.astro";
 import Footer from "@/components/Footer.astro";
 import { renderInlineMarkdown } from "@/utils/markdownInline";
+import { getPhotos, getSortedGallery } from "@/utils/gallery";
 
-const galleryDir = path.join(process.cwd(), "public/images/gallery");
-const imgExts = new Set([".jpg", ".jpeg", ".png", ".webp", ".avif", ".gif"]);
-const vidExts = new Set([".mp4", ".webm", ".mov"]);
+type MediaItem = {
+  src: string;
+  thumb?: string;
+  caption: string;
+  alt: string;
+  type: "image" | "video";
+};
 
-const captionsFile = path.join(galleryDir, "_captions.json");
-const captions: Record<string, string> = fs.existsSync(captionsFile)
-  ? JSON.parse(fs.readFileSync(captionsFile, "utf-8"))
-  : {};
-
-type MediaItem = { src: string; caption: string; type: "image" | "video" };
-
-const items: MediaItem[] = fs.existsSync(galleryDir)
-  ? fs.readdirSync(galleryDir)
-      .filter(f => {
-        const ext = path.extname(f).toLowerCase();
-        return imgExts.has(ext) || vidExts.has(ext);
-      })
-      .sort((a, b) => b.localeCompare(a))
-      .map(f => {
-        const ext = path.extname(f).toLowerCase();
-        return {
-          src: `/images/gallery/${f}`,
-          caption: renderInlineMarkdown(captions[f] ?? ""),
-          type: vidExts.has(ext) ? "video" : "image",
-        };
-      })
-  : [];
+const entries = await getSortedGallery();
+const items: MediaItem[] = (
+  await Promise.all(
+    entries.map(async entry => {
+      const caption = renderInlineMarkdown(entry.data.caption ?? "");
+      const alt = caption.replace(/<[^>]+>/g, "");
+      const media: MediaItem[] = (await getPhotos(entry)).map(photo => ({
+        ...photo,
+        caption,
+        alt,
+        type: "image",
+      }));
+      if (entry.data.video) {
+        media.push({ src: entry.data.video, caption, alt, type: "video" });
+      }
+      return media;
+    })
+  )
+).flat();
 ---
 
 <Layout title="Foto — Odnikud">
@@ -71,8 +70,8 @@ const items: MediaItem[] = fs.existsSync(galleryDir)
                 </>
               ) : (
                 <img
-                  src={item.src}
-                  alt={item.caption}
+                  src={item.thumb}
+                  alt={item.alt}
                   class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105 pointer-events-none"
                   loading="lazy"
                 />
@@ -171,7 +170,7 @@ const items: MediaItem[] = fs.existsSync(galleryDir)
 
     function show(index) {
       current = (index + items.length) % items.length;
-      const { src, caption, type } = items[current];
+      const { src, caption, alt, type } = items[current];
 
       lbVideo.pause();
       lbVideo.src = "";
@@ -183,7 +182,7 @@ const items: MediaItem[] = fs.existsSync(galleryDir)
         lbImg.classList.add("hidden");
       } else {
         lbImg.src = src;
-        lbImg.alt = caption;
+        lbImg.alt = alt;
         lbImg.classList.remove("hidden");
         lbVideo.classList.add("hidden");
       }
