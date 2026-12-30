@@ -14,8 +14,60 @@ media:
     rename: random
     # Cloudflare Pages non accetta file oltre i 25 MB
     maxsize: 24MB
+  - name: immagini
+    label: Immagini dei post
+    input: public/images/post
+    output: /images/post
+    extensions: [jpg, jpeg, png, webp, gif]
+    rename: random
 
 content:
+  - name: blog
+    label: Post
+    type: collection
+    path: src/data/blog
+    filename: "{year}-{month}-{day}-{primary}.md"
+    create:
+      label: Nuovo post
+    view:
+      fields: [title, pubDatetime, draft]
+      primary: title
+      sort: [pubDatetime, title]
+      search: [title, description]
+      default:
+        sort: pubDatetime
+        order: desc
+    fields:
+      - name: title
+        label: Titolo
+        type: string
+        required: true
+      - name: pubDatetime
+        label: Data
+        description: Con una data futura il post esce solo alla prima pubblicazione del sito successiva a quel giorno.
+        type: date
+        required: true
+      - name: description
+        label: Descrizione
+        description: Una o due frasi, per gli elenchi e le anteprime.
+        type: text
+        required: true
+      - name: tags
+        label: Tag
+        type: string
+        list: true
+      - name: draft
+        label: Bozza
+        description: Se attivo, il post viene salvato ma non compare sul sito.
+        type: boolean
+        default: false
+      - name: body
+        label: Testo
+        description: Per i post con HTML o con la traduzione, usare la modalità Source.
+        type: rich-text
+        options:
+          media: immagini
+
   - name: gallery
     label: Foto
     type: collection

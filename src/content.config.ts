@@ -9,12 +9,16 @@ const blog = defineCollection({
   schema: ({ image }) =>
     z.object({
       author: z.string().default(SITE.author),
-      pubDatetime: z.date(),
+      // Pages CMS può salvare la data come testo e lasciare null i campi vuoti
+      pubDatetime: z.coerce.date(),
       modDatetime: z.date().optional().nullable(),
       title: z.string(),
       featured: z.boolean().optional(),
       draft: z.boolean().optional(),
-      tags: z.array(z.string()).default(["others"]),
+      tags: z
+        .array(z.string())
+        .nullish()
+        .transform(tags => tags ?? ["others"]),
       ogImage: image().or(z.string()).optional(),
       description: z.string(),
       canonicalURL: z.string().optional(),
