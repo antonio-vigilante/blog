@@ -7,7 +7,7 @@ tags:
   - Ucraina
   - diritto internazionale
 description: >
-L'aggressione a Cuba è un crimine. Lo è anche quella all'Ucraina, che L'Avana ha giustificato. Sette principi contro il campismo.
+  L'aggressione a Cuba è un crimine. Lo è anche quella all'Ucraina, che L'Avana ha giustificato. Sette principi contro il campismo.
    
 ---
 Il 22 febbraio 2022, alla vigilia dell'invasione dell'Ucraina, il ministero degli Esteri cubano [aveva definito](https://cubaminrex.cu/es/llamamos-preservar-la-paz-y-la-seguridad-internacionales) l'espansione della NATO una minaccia per la Russia, accusando Washington di manipolare la comunità internazionale e sostenendo che Mosca aveva il "diritto di difendersi". Nel marzo del 2022 Cuba [si è astenuta](https://digitallibrary.un.org/record/3959039) sulla risoluzione dell'ONU contro l'aggressione all'Ucraina; ad aprile ha votato [contro la sospensione della Russia dal Consiglio per i diritti umani](https://news.un.org/en/story/2022/04/1115782); si è astenuta di nuovo a ottobre [sulla risoluzione che dichiarava invalide le annessioni russe](https://digitallibrary.un.org/record/3990400/export/tm) e nel febbraio 2023 [su quella che chiedeva una pace giusta](https://digitallibrary.un.org/record/4003921?ln=en).
