@@ -5,6 +5,7 @@ import tailwindcss from "@tailwindcss/vite";
 import remarkToc from "remark-toc";
 import remarkCollapse from "remark-collapse";
 import remarkTranslation from "./src/utils/remarkTranslation";
+import stripImageMetadata from "./src/integrations/stripImageMetadata";
 
 import {
   transformerNotationDiff,
@@ -22,7 +23,7 @@ export default defineConfig({
   integrations: [sitemap({
     entryLimit: 45000,
     // filter: (page) => !page.endsWith("/archives"), // opzionale
-  }), mdx()],
+  }), mdx(), stripImageMetadata()],
 
   markdown: {
     remarkPlugins: [
