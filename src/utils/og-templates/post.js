@@ -1,7 +1,6 @@
 import satori from "satori";
 // import { html } from "satori-html";
-import { SITE } from "@/config";
-import loadGoogleFonts from "../loadGoogleFont";
+import loadOgFonts from "../loadOgFonts";
 
 // const markup = html`<div
 //       style={{
@@ -99,6 +98,7 @@ export default async post => {
       type: "div",
       props: {
         style: {
+          fontFamily: "Inter",
           background: "#fefbfb",
           width: "100%",
           height: "100%",
@@ -221,9 +221,7 @@ export default async post => {
       width: 1200,
       height: 630,
       embedFont: true,
-      fonts: await loadGoogleFonts(
-        post.data.title + post.data.author + SITE.title + "by"
-      ),
+      fonts: await loadOgFonts(),
     }
   );
 };

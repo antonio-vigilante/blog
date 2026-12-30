@@ -4,7 +4,8 @@ import postOgImage from "./og-templates/post";
 import siteOgImage from "./og-templates/site";
 
 function svgBufferToPngBuffer(svg: string) {
-  const resvg = new Resvg(svg);
+  // satori converte il testo in tracciati: i font di sistema non servono
+  const resvg = new Resvg(svg, { font: { loadSystemFonts: false } });
   const pngData = resvg.render();
   return pngData.asPng();
 }
