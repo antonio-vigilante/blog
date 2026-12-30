@@ -63,10 +63,16 @@ content:
         default: false
       - name: body
         label: Testo
-        description: Per i post con HTML o con la traduzione, usare la modalità Source.
+        description: Per i post con note, HTML o traduzione, usare la modalità Source.
         type: rich-text
         options:
           media: immagini
+          # Sintassi che l'editor visuale altrimenti altera
+          preserve:
+            # note a piè di pagina: [^1]
+            - { start: "[^", end: "]" }
+            # segnaposto <!-- translation -->
+            - { start: "<!--", end: "-->" }
 
   - name: gallery
     label: Foto
