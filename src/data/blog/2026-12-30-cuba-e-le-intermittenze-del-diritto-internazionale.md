@@ -30,4 +30,4 @@ Cinque. Subire un'aggressione non rende innocenti, né lungimiranti. Nell'ottobr
 
 Sei. Il diritto internazionale non è un premio alla coerenza. Se valesse solo per chi lo ha sempre difeso, non varrebbe per nessuno. Il consigliere di Putin Ushakov ha definito l'attacco a Cuba "[un atto di aggressione non provocata](https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba)". Detto da lui è grottesco, ma è vero. E la verità resta tale anche sulla bocca di un ipocrita.
 
-Sette. Il disegno che si sta delineando è chiaro: poche grandi potenze tendono a spartirsi il mondo, pretendendo le loro aree di influenza. Condannare le aggressioni degli uni e giustificare quelle degli altri, pretendendo che in questo disegno vi siano dei buoni e dei cattivi, vuol dire assecondare questo disegno.  
+Sette. Il disegno che si sta delineando è chiaro: poche grandi potenze tendono a spartirsi il mondo, pretendendo le loro aree di influenza. Condannare le aggressioni degli uni e giustificare quelle degli altri, illudendosi che vi siano dei buoni e dei cattivi, vuol dire assecondare questo disegno.  
