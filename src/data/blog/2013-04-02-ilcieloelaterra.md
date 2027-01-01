@@ -33,22 +33,22 @@ Sembra dunque che vi siano tutte le premesse per un nuovo rapporto non solo con 
 
 Di qui, anche, conclusioni non proprio esaltanti sul rapporto tra scienza e fede. "La scienza - scrive Bergoglio - ha una sua autonomia, che va rispettata e incoraggiata. Non dobbiamo intrometterci nell'autonomia dello scienziato. A meno che questi non oltrepassi il proprio campo e sconfini nel trascendente. La scienza è fondamentale in funzione del precetto di Dio: 'Siate fecondi e moltiplicatevi, riempite la terra e soggiogatela'" [^9]. Questo vuol dire, in sostanza, negare qualsiasi valore conoscitivo alla scienza e ridurla alla tecnica. E' sorprendente che un religioso che ha scelto come papa il nome Francesco sia così ossessionato dal dominio sulla natura, quel dominio nel quale molti pensatori, anche religiosi, anche cattolici, hanno scorto e scorgono la radice dell'attuale crisi ecologica. La scienza è scienza, ossia conoscenza. Il suo valore principale consiste nella ricerca della verità, non nel dominio della natura. La tecnoscienza è una degenerazione, una prostituzione del fine puramente conoscitivo della scienza. E' inevitabile che la scienza oltrepassi il proprio campo, se il confine che le ha imposto il religioso è quello della tecnica. Si pensi alla fisica. Sappiamo che l'universo nel quale viviamo è di una complessità straordinaria, tale che per pensarlo dobbiamo accantonare il modo corrente di pensare cose come lo spazio ed il tempo. Possiamo, al cospetto di queste teorie, continuare a pensare alla creazione dal nulla? Possiamo pensare un Dio che crea i cieli e la terra "in principio"? Ha senso il concetto di principio, ad esempio? Porsi queste domande per un cattolico vuol dire interrogarsi, confrontarsi in modo aperto con la scienza. Dirsi che la fisica non riguarda la fede, perché il suo campo è quello del dominio del mondo, e nulla ha a che fare col campo intangibile e sicuro della verità religiosa, vuol dire peccare ancora una volta di arroganza religiosa.
 
-[1]:  J. Bergoglio, A. Skorka, _Il cielo e la terra_, tr. it., La Biblioteca di Repubblica - L'Espresso, Roma 2013, p. 24. 
+[^1]: J. Bergoglio, A. Skorka, _Il cielo e la terra_, tr. it., La Biblioteca di Repubblica - L'Espresso, Roma 2013, p. 24. 
 
-[2]: Ivi, p. 134. 
+[^2]: Ivi, p. 134. 
 
-[3]:0 Ivi, pp. 23-24. 
+[^3]: Ivi, pp. 23-24. 
 
-[4]: S. Weil, _L'ombra e la grazia_, tr. it., Rusconi, Milano 1996, p. 29. 
+[^4]: S. Weil, _L'ombra e la grazia_, tr. it., Rusconi, Milano 1996, p. 29. 
 
-[5]: M. Eckhart, _Sermoni tedeschi_, tr. it., Adelphi, Milano 1997, p. 133.
+[^5]: M. Eckhart, _Sermoni tedeschi_, tr. it., Adelphi, Milano 1997, p. 133.
 
-[6]:  J. Bergoglio, A. Skorka, _Il cielo e la terra_, cit., p. 29. 
+[^6]: J. Bergoglio, A. Skorka, _Il cielo e la terra_, cit., p. 29. 
 
-[7]: Ivi, p. 31. 
+[^7]: Ivi, p. 31. 
 
-[8]: Ivi, p. 110. 
+[^8]: Ivi, p. 110. 
 
-[9]: Ivi, p. 116.
+[^9]: Ivi, p. 116.
 
 _Editoriale per [Stato Quotidiano](http://www.statoquotidiano.it/01/04/2013/papa-francesco-tra-arroganza-ed-interrogazione/134741/)._

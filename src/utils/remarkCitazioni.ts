@@ -1,5 +1,5 @@
 /**
- * Trasforma le citazioni dei post in rimandi alle «Opere citate»:
+ * Trasforma le citazioni dei post in rimandi alle «Riferimenti»:
  *   [@dewey1971, p. 12]   →  (Dewey 1971, p. 12)
  *   @dewey1971 [p. 12]    →  Dewey 1971, p. 12
  *   [-@dewey1971]         →  (1971)

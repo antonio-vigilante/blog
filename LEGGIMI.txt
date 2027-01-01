@@ -67,7 +67,7 @@ Citarla in un post, con la chiave:
   @dewey1971 [p. 12]                     →  Dewey 1971, p. 12
   [-@dewey1971]                          →  (1971)
 
-In fondo al post compare da sola la sezione «Opere citate». Per elencare
+In fondo al post compare da sola la sezione «Riferimenti». Per elencare
 un'opera senza citarla nel testo, sceglila nel campo «Opere citate» del
 post. La pagina /bibliografia raccoglie tutte le opere con i post che le
 citano; la voce nel menu compare con la prima opera.
