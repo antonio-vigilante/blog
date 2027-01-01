@@ -1,0 +1,10 @@
+{
+  "chiave": "lucrezio2019",
+  "tipo": "libro",
+  "autori": ["Lucrezio"],
+  "titolo": "De Rerum Natura",
+  "traduttori": ["Herlitzka, Roberto"],
+  "editore": "La nave di Teseo",
+  "citta": "Milano",
+  "anno": "2019"
+}

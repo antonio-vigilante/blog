@@ -1,0 +1,9 @@
+{
+  "chiave": "singer2010",
+  "tipo": "libro",
+  "autori": ["Singer, P."],
+  "titolo": "Liberazione animale",
+  "editore": "il Saggiatore",
+  "citta": "Milano",
+  "anno": "2010"
+}

@@ -1,0 +1,9 @@
+{
+  "chiave": "condorcet1966",
+  "tipo": "libro",
+  "autori": ["Condorcet"],
+  "titolo": "Sull'istruzione pubblica",
+  "editore": "Libreria Editrice Canova",
+  "citta": "Treviso",
+  "anno": "1966"
+}

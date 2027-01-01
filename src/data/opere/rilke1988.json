@@ -1,0 +1,9 @@
+{
+  "chiave": "rilke1988",
+  "tipo": "libro",
+  "autori": ["Rilke"],
+  "titolo": "Quaderni di Malte Laurids Brigge",
+  "editore": "Mondadori",
+  "citta": "Milano",
+  "anno": "1988"
+}

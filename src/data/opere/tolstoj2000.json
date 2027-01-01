@@ -1,0 +1,9 @@
+{
+  "chiave": "tolstoj2000",
+  "tipo": "libro",
+  "autori": ["Tolstoj, L."],
+  "titolo": "La confessione",
+  "editore": "Studio Editoriale",
+  "citta": "Milano",
+  "anno": "2000"
+}

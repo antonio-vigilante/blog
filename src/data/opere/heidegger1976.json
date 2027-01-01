@@ -1,0 +1,9 @@
+{
+  "chiave": "heidegger1976",
+  "tipo": "libro",
+  "autori": ["Heidegger"],
+  "titolo": "Essere e tempo",
+  "editore": "Longanesi",
+  "citta": "Milano",
+  "anno": "1976"
+}

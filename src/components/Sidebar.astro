@@ -8,6 +8,7 @@ import IconInfo from "@/assets/icons/IconInfo.svg";
 import IconHash from "@/assets/icons/IconHash.svg";
 import IconUser from "@/assets/icons/IconUser.svg";
 import IconBook from "@/assets/icons/IconBook.svg";
+import IconBookmark from "@/assets/icons/IconBookmark.svg";
 import IconArchive from "@/assets/icons/IconArchive.svg";
 import IconGraph from "@/assets/icons/IconGraph.svg";
 import IconSearch from "@/assets/icons/IconSearch.svg";
@@ -23,6 +24,9 @@ const currentPath =
   pathname.endsWith("/") && pathname !== "/" ? pathname.slice(0, -1) : pathname;
 const isActive = (path: string) =>
   currentPath === path || currentPath.startsWith(path + "/");
+
+// La voce compare quando c'è almeno un'opera
+const haBibliografia = (await getCollection("opere")).length > 0;
 
 const posts = await getCollection("blog");
 const sortedPosts = getSortedPosts(posts);
@@ -105,6 +109,22 @@ const featuredPosts = sortedPosts.filter(({ data }) => data.featured).slice(0, 5
             <span class="nav-label">I miei libri</span>
           </a>
         </li>
+        {
+          haBibliografia && (
+            <li>
+              <a
+                href="/bibliografia"
+                class:list={[
+                  "nav-link group flex items-center gap-2 py-2 px-2 rounded text-base hover:text-accent transition-colors",
+                  { "text-accent font-semibold nav-active": isActive("/bibliografia") },
+                ]}
+              >
+                <IconBookmark class="size-5 shrink-0 fill-transparent stroke-current stroke-2 transition-transform group-hover:rotate-6" />
+                <span class="nav-label">Bibliografia</span>
+              </a>
+            </li>
+          )
+        }
         {
           SITE.showArchives && (
             <li>

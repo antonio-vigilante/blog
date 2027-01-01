@@ -1,0 +1,10 @@
+{
+  "chiave": "gandhi1996",
+  "tipo": "libro",
+  "autori": ["Gandhi"],
+  "titolo": "Teoria e pratica della nonviolenza",
+  "curatori": ["Pontara, Giuliano"],
+  "editore": "Einaudi",
+  "citta": "Torino",
+  "anno": "1996"
+}

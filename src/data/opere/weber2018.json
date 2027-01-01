@@ -1,0 +1,11 @@
+{
+  "chiave": "weber2018",
+  "tipo": "libro",
+  "autori": ["Weber, M."],
+  "titolo": "Il lavoro intellettuale come professione",
+  "curatori": ["Cacciari, Massimo"],
+  "traduttori": ["Rossi, Pietro", "Tuccari, Francesco"],
+  "editore": "Mondadori",
+  "citta": "Milano",
+  "anno": "2018"
+}

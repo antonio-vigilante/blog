@@ -1,0 +1,9 @@
+{
+  "chiave": "rizza2016",
+  "tipo": "libro",
+  "autori": ["Rizza, Aldo"],
+  "titolo": "Sulle orme di Athena",
+  "editore": "Libreria universitaria",
+  "citta": "Padova",
+  "anno": "2016"
+}

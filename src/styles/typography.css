@@ -124,6 +124,28 @@
   }
 }
 
+/* Opere citate e pagina Bibliografia */
+@layer base {
+  .app-prose .opere {
+    list-style: none;
+    padding: 0;
+  }
+
+  .app-prose .opere li {
+    padding-left: 1.5rem;
+    text-indent: -1.5rem;
+    overflow-wrap: anywhere;
+    scroll-margin-top: 1.5rem;
+  }
+
+  .app-prose .opere small {
+    display: block;
+    padding-left: 1.5rem;
+    text-indent: 0;
+    opacity: 0.8;
+  }
+}
+
 @layer base {
   .app-prose a {
     color: #8B2323;

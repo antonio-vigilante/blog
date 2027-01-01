@@ -55,6 +55,27 @@ La maschera si configura nel file .pages.yml. Le foto stanno in
 src/assets/gallery, le schede con data e didascalia in src/data/gallery.
 
 
+BIBLIOGRAFIA E OPERE CITATE
+───────────────────────────
+Aggiungere un'opera:
+  1. Apri  https://app.pagescms.org , poi  Bibliografia → Nuova opera
+  2. Scrivi la chiave (cognome e anno: dewey1971), i dati e salva
+
+Citarla in un post, con la chiave:
+  [@dewey1971, p. 12]                    →  (Dewey 1971, p. 12)
+  [vedi @dewey1971, p. 12; @freire1968]  →  (vedi Dewey 1971, p. 12; Freire 1968)
+  @dewey1971 [p. 12]                     →  Dewey 1971, p. 12
+  [-@dewey1971]                          →  (1971)
+
+In fondo al post compare da sola la sezione «Opere citate». Per elencare
+un'opera senza citarla nel testo, sceglila nel campo «Opere citate» del
+post. La pagina /bibliografia raccoglie tutte le opere con i post che le
+citano; la voce nel menu compare con la prima opera.
+
+Se una chiave non esiste, nel post resta scritta così com'è. Non cambiare
+una chiave già usata. Le opere stanno in src/data/opere, una per file.
+
+
 PUBBLICARE IL BLOG
 ──────────────────
 Il blog viene pubblicato automaticamente su Cloudflare Pages

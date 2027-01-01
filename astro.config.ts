@@ -5,6 +5,9 @@ import tailwindcss from "@tailwindcss/vite";
 import remarkToc from "remark-toc";
 import remarkCollapse from "remark-collapse";
 import remarkTranslation from "./src/utils/remarkTranslation";
+import remarkCitazioni, {
+  leggiBibliografia,
+} from "./src/utils/remarkCitazioni";
 import stripImageMetadata from "./src/integrations/stripImageMetadata";
 
 import {
@@ -30,6 +33,7 @@ export default defineConfig({
       remarkToc,
       [remarkCollapse, { test: "Table of contents" }],
       remarkTranslation,
+      [remarkCitazioni, { bibliografia: leggiBibliografia() }],
     ],
     shikiConfig: {
       themes: { light: "min-light", dark: "night-owl" },

@@ -1,0 +1,10 @@
+{
+  "chiave": "bernardino1989",
+  "tipo": "libro",
+  "autori": ["Bernardino da Siena"],
+  "titolo": "Prediche volgari sul Campo di Siena",
+  "curatori": ["Delcorno, Carlo"],
+  "editore": "Rusconi",
+  "citta": "Milano",
+  "anno": "1989"
+}

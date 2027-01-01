@@ -9,6 +9,7 @@ import ShareLinks from "@/components/ShareLinks.astro";
 import BackButton from "@/components/BackButton.astro";
 import BackToTopButton from "@/components/BackToTopButton.astro";
 import AuthorCard from "@/components/AuthorCard.astro";
+import OpereCitate from "@/components/OpereCitate.astro";
 import RelatedPosts from "@/components/RelatedPosts.astro";
 import getRelatedPosts from "@/utils/getRelatedPosts";
 import { getPath } from "@/utils/getPath";
@@ -155,6 +156,8 @@ const relatedPosts = getRelatedPosts(post, posts);
     >
       <Content />
     </article>
+
+    <OpereCitate {post} {...langProps} />
     
 
     <hr class="my-8 border-dashed" />

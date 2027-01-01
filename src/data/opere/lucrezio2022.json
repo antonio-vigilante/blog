@@ -1,0 +1,10 @@
+{
+  "chiave": "lucrezio2022",
+  "tipo": "libro",
+  "autori": ["Lucrezio"],
+  "titolo": "De Rerum Natura",
+  "traduttori": ["De Angelis, Milo"],
+  "editore": "Mondadori",
+  "citta": "Milano",
+  "anno": "2022"
+}

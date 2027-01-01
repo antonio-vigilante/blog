@@ -1,0 +1,9 @@
+{
+  "chiave": "francesco2015",
+  "tipo": "libro",
+  "autori": ["Francesco"],
+  "titolo": "Lettera enciclica Laudato si' del Santo Padre Francesco sulla cura della casa comune",
+  "editore": "Tipografia Vaticana",
+  "citta": "Roma",
+  "anno": "2015"
+}

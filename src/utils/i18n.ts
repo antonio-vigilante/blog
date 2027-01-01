@@ -19,6 +19,7 @@ export const UI = {
     comment: "Hai un commento?",
     writeMe: "Scrivimi",
     chooseLang: "Lingua",
+    worksCited: "Opere citate",
   },
   en: {
     updated: "Updated:",
@@ -30,6 +31,7 @@ export const UI = {
     comment: "Any comments?",
     writeMe: "Write to me",
     chooseLang: "Language",
+    worksCited: "Works cited",
   },
 } as const;
 

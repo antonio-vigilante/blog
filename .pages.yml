@@ -56,6 +56,16 @@ content:
         label: Tag
         type: string
         list: true
+      - name: opere
+        label: Opere citate
+        description: Compaiono in fondo al post. Quelle citate nel testo con la chiave, per esempio [@dewey1971, p. 12], si aggiungono da sole.
+        type: reference
+        options:
+          collection: opere
+          multiple: true
+          value: "{basename}"
+          label: "{fields.chiave}: {fields.titolo}"
+          search: "fields.chiave,fields.titolo"
       - name: draft
         label: Bozza
         description: Se attivo, il post viene salvato ma non compare sul sito.
@@ -71,6 +81,8 @@ content:
           preserve:
             # note a piè di pagina: [^1]
             - { start: "[^", end: "]" }
+            # citazioni: [@dewey1971, p. 12]
+            - { start: "[@", end: "]" }
             # segnaposto <!-- translation -->
             - { start: "<!--", end: "-->" }
 
@@ -115,6 +127,95 @@ content:
         type: file
         options:
           media: video
+
+  - name: opere
+    label: Bibliografia
+    type: collection
+    path: src/data/opere
+    format: json
+    filename: "{fields.chiave}.json"
+    create:
+      label: Nuova opera
+    view:
+      fields: [titolo, chiave, editore, anno]
+      primary: titolo
+      sort: [chiave, titolo, anno]
+      search: [chiave, titolo]
+      default:
+        sort: chiave
+        order: asc
+    fields:
+      - name: chiave
+        label: Chiave
+        description: "Serve per citare l'opera: cognome e anno, per esempio dewey1971. Non cambiarla dopo averla usata in un post."
+        type: string
+        required: true
+        pattern:
+          regex: "^[a-z0-9]+(-[a-z0-9]+)*$"
+          message: Solo lettere minuscole senza accenti, cifre e trattini.
+      - name: tipo
+        label: Tipo
+        type: select
+        required: true
+        default: libro
+        options:
+          values:
+            - { value: libro, label: Libro }
+            - { value: capitolo, label: Capitolo o saggio in un volume }
+            - { value: articolo, label: Articolo di rivista }
+      - name: autori
+        label: Autori
+        description: "Uno per riga, prima il cognome: Dewey, John. Senza virgola il nome resta com'è: Scuola di Barbiana."
+        type: string
+        list: true
+      - name: titolo
+        label: Titolo
+        description: Titolo e sottotitolo, senza segni di formattazione.
+        type: string
+        required: true
+      - name: curatori
+        label: Curatori
+        description: "Uno per riga, prima il cognome."
+        type: string
+        list: true
+      - name: traduttori
+        label: Traduttori
+        description: "Uno per riga, prima il cognome."
+        type: string
+        list: true
+      - name: contenitore
+        label: Rivista o volume
+        description: Solo per articoli e capitoli. Il titolo della rivista o del volume che li contiene.
+        type: string
+      - name: numero
+        label: Volume e numero
+        description: "Come deve apparire, per esempio: vol. II, oppure n. 4."
+        type: string
+      - name: editore
+        label: Editore
+        type: string
+      - name: citta
+        label: Città
+        type: string
+      - name: anno
+        label: Anno
+        type: string
+      - name: originale
+        label: Edizione originale
+        description: L'anno, se diverso.
+        type: string
+      - name: pagine
+        label: Pagine
+        description: Solo per articoli e capitoli, per esempio 12-34.
+        type: string
+      - name: url
+        label: Indirizzo
+        description: Facoltativo, comincia con https://
+        type: string
+      - name: nota
+        label: Nota
+        description: Facoltativa, in fondo alla voce.
+        type: string
 
 settings:
   content:

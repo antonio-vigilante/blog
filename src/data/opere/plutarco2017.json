@@ -1,0 +1,10 @@
+{
+  "chiave": "plutarco2017",
+  "tipo": "libro",
+  "autori": ["Plutarco"],
+  "titolo": "Tutti i Moralia",
+  "traduttori": ["Pisani, Giuliano"],
+  "editore": "Bompiani",
+  "citta": "Milano",
+  "anno": "2017"
+}

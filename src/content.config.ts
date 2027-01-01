@@ -34,7 +34,33 @@ const blog = defineCollection({
           description: z.string().optional(),
         })
         .optional(),
+      // Chiavi delle opere citate (src/data/opere), oltre a quelle citate nel testo
+      opere: z.array(z.string()).nullish(),
     }),
+});
+
+// Bibliografia: un file per opera, compilato da Pages CMS (i campi vuoti possono essere null)
+const campo = z.union([z.string(), z.number()]).nullish();
+const nomi = z.array(z.string().nullish()).nullish();
+const opere = defineCollection({
+  loader: glob({ pattern: "*.json", base: "./src/data/opere" }),
+  schema: z.object({
+    chiave: z.string().nullish(),
+    tipo: z.string().nullish(),
+    autori: nomi,
+    curatori: nomi,
+    traduttori: nomi,
+    titolo: z.string(),
+    contenitore: z.string().nullish(),
+    numero: campo,
+    editore: z.string().nullish(),
+    citta: z.string().nullish(),
+    anno: campo,
+    originale: campo,
+    pagine: campo,
+    url: z.string().nullish(),
+    nota: z.string().nullish(),
+  }),
 });
 
 export const GALLERY_PATH = "src/data/gallery";
@@ -55,4 +81,4 @@ const gallery = defineCollection({
   }),
 });
 
-export const collections = { blog, gallery };
+export const collections = { blog, gallery, opere };

@@ -1,0 +1,10 @@
+{
+  "chiave": "plotino1992",
+  "tipo": "libro",
+  "autori": ["Plotino"],
+  "titolo": "Enneadi",
+  "traduttori": ["Faggin, G."],
+  "editore": "Rusconi",
+  "citta": "Milano",
+  "anno": "1992"
+}

@@ -1,0 +1,49 @@
+---
+import { getCollection } from "astro:content";
+import AboutLayout from "@/layouts/AboutLayout.astro";
+import { getBibliografia, opereDelPost } from "@/utils/getBibliografia";
+import { getPath } from "@/utils/getPath";
+import getSortedPosts from "@/utils/getSortedPosts";
+
+const bibliografia = await getBibliografia();
+const citataIn = new Map<string, { titolo: string; url: string }[]>();
+for (const post of getSortedPosts(await getCollection("blog"))) {
+  for (const { chiave } of opereDelPost(post, bibliografia)) {
+    const voce = {
+      titolo: post.data.title,
+      url: getPath(post.id, post.filePath),
+    };
+    citataIn.set(chiave, [...(citataIn.get(chiave) ?? []), voce]);
+  }
+}
+const opere = Object.values(bibliografia);
+---
+
+<AboutLayout
+  frontmatter={{
+    title: "Bibliografia",
+    description: "Le opere citate nei post, con i post in cui se ne parla.",
+  }}
+>
+  {opere.length === 0 && <p>Non ci sono ancora opere.</p>}
+  <ul class="opere">
+    {
+      opere.map(o => (
+        <li id={`rif-${o.chiave}`}>
+          <span set:html={o.html} />
+          {citataIn.has(o.chiave) && (
+            <small>
+              In:{" "}
+              {citataIn.get(o.chiave)!.map((p, i) => (
+                <>
+                  {i > 0 && ", "}
+                  <a href={p.url}>{p.titolo}</a>
+                </>
+              ))}
+            </small>
+          )}
+        </li>
+      ))
+    }
+  </ul>
+</AboutLayout>

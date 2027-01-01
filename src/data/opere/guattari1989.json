@@ -1,0 +1,9 @@
+{
+  "chiave": "guattari1989",
+  "tipo": "libro",
+  "autori": ["Guattari, F."],
+  "titolo": "Les trois écologies",
+  "editore": "Galilée",
+  "citta": "Paris",
+  "anno": "1989"
+}

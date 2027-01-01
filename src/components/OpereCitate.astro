@@ -1,0 +1,30 @@
+---
+import type { CollectionEntry } from "astro:content";
+import { getBibliografia, opereDelPost } from "@/utils/getBibliografia";
+import type { Lang } from "@/utils/i18n";
+import Tr from "./Tr.astro";
+
+export interface Props {
+  post: CollectionEntry<"blog">;
+  lang: Lang;
+  altLang?: Lang;
+}
+
+const { post, lang, altLang } = Astro.props;
+const opere = opereDelPost(post, await getBibliografia());
+---
+
+{
+  opere.length > 0 && (
+    <section class="app-prose mx-auto mt-10 max-w-app px-0">
+      <h2>
+        <Tr k="worksCited" {lang} {altLang} />
+      </h2>
+      <ul class="opere">
+        {opere.map(o => (
+          <li id={`rif-${o.chiave}`} set:html={o.html} />
+        ))}
+      </ul>
+    </section>
+  )
+}

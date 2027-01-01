@@ -1,0 +1,9 @@
+{
+  "chiave": "milani2017",
+  "tipo": "libro",
+  "autori": ["Milani, Lorenzo"],
+  "titolo": "Tutte le opere",
+  "editore": "Mondadori",
+  "citta": "Milano",
+  "anno": "2017"
+}

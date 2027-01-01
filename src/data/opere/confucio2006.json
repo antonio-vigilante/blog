@@ -1,0 +1,10 @@
+{
+  "chiave": "confucio2006",
+  "tipo": "libro",
+  "autori": ["Confucio"],
+  "titolo": "Dialoghi",
+  "curatori": ["Lippiello, Tiziana"],
+  "editore": "Einaudi",
+  "citta": "Torino",
+  "anno": "2006"
+}
