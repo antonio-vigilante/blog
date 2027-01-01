@@ -8,6 +8,9 @@ description: >
   Rileggere oggi Lapassade può sembrare impresa disperata, se si considera la spoliticizzazione attuale degli studenti, la loro scarsa propensione a discutere ruoli, poteri, dinamiche sociali, il 
   ripiegamento sul privato; se si considera, ancora, il disorientamento degli stessi docenti, sempre più in difficoltà, anzi in imbarazzo in una istituzione che, non più attraversata da fremiti 
   rivoluzionari, appare poco credibile anche come strumento della conservazione sociale. E' invece un atto di speranza. E di ribellione.
+opere:
+  - gueli2018
+  - lapassade1974
 ---
 
 Quando ho cominciato a insegnare, ormai vent'anni fa, non avevo molti libri nel mio bagaglio leggero di giovane docente. L'università mi aveva formato soprattutto sulla fenomenologia, l'ermeneutica e il personalismo, ma nessuna di queste teorie mi persuadeva. Presa la laurea, ho cominciato da zero o quasi il lavoro di farmi una cultura filosofica e pedagogica adeguata al mio sentire; un lavoro che non è ancora finito.  

@@ -5,6 +5,11 @@ tags:
   - scuola
 description: >
    Una replica alle obiezioni di Andrea Gilardoni al mio articolo "La crisi culturale della scuola italiana".
+opere:
+  - deconciliis2014
+  - mastrocola2011
+  - recalcati2014
+  - vigilante2014
 ---
 
 Andrea Gilardoni ha avuto la bontà di replicare con [un suo articolo](http://www.glistatigenerali.com/scuola/una-scuola-che-non-esiste-una-replica/) al mio [_La crisi culturale della scuola italiana_](http://www.glistatigenerali.com/scuola/la-crisi-culturale-della-scuola-italiana/), "ennesimo articolo negativo sulla scuola italiana in un periodo in cui le scelte del governo potrebbero risultare decisive per il nostro futuro" - come se il governo non aspettasse che il mio articolo per bistrattare la scuola, ed eventuali provvedimenti negativi dovessero essere messi sul mio conto. Avrei apprezzato maggiormente la sua replica, devo dire, se si fosse limitato a discutere le mie tesi, evitando osservazioni antipatiche sulla mia persona (e paradossalmente facendomi al contempo la lezione sul galateo della discussione). Spero che non me ne vorrà se nella mia controreplica mi limiterò agli argomenti. 

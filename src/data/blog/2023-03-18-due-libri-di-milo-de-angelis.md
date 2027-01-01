@@ -6,6 +6,10 @@ tags:
  - Milo De Angelis
  - poesia
 description: La traduzione del "De Rerum Natura" e "Linea intera, linea spezzata".
+opere:
+  - deangelis2021
+  - lucrezio2019
+  - lucrezio2022
 ---
 
 Il _De Rerum Natura_ di Lucrezio tradotto da Milo De Angelis (Mondadori, Milano 2022), uno dei maggiori poeti italiani, era da tempo nell'elenco dei libri da leggere. È arrivato ora il suo tempo, insieme alla traduzione dei primi quattro libri del poema di Roberto Herlitzka (La nave di Tesero, Milano 2019). Quest'ultima è un'operazione singolare: un Lucrezio non solo tradotto in endecasillabi (come nella classica traduzione di Alessandro Marchetti), ma reso con un linguaggio anacronistico, bisognoso a sua volte, si direbbe, di traduzione. Per averne un saggio:

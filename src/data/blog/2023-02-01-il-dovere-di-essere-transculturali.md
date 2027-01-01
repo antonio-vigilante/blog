@@ -5,6 +5,8 @@ pubDatetime: 2023-02-01
 tags: 
   - filosofia interculturale
 description: "Che non si possa continuare, in un mondo globalizzato, a insegnare filosofia (e storia, e arte, e non solo) come se esistesse solo l’Europa, o come se solo l’Europa avesse prodotto cultura, è per me una cosa che non dovrebbe richiedere troppo sforzo argomentativo. E invece le resistenze sono di gran lunga maggiori dei consensi.."
+opere:
+  - vannorden2019
 ---
 
 Nell’ultimo numero di “Educazione Aperta” è uscito [un mio saggio](https://www.educazioneaperta.it/finestre-interculturali-aprire-la-didattica-della-filosofia-al-pensiero-cinese.html) piuttosto lungo su perché e come inserire il pensiero cinese nella didattica della filosofia. È un tema, quella della didattica comparata e transculturale della filosofia, di cui mi sono occupato in un altro saggio comparso sulla stessa rivista; mi piacerebbe raccogliere i due saggi in volume, integrandoli con uno studio sulla didattica della filosofia indiana. Sto intanto lavorando a un sito – [Monimos. Mondi filosofici](https://www.monimos.org/) – con il quale intendo offrire con licenza aperta materiali per una simile didattica non eurocentrica.

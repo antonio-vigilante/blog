@@ -6,6 +6,12 @@ tags:
   - "Danilo Dolci"
   - "Gli Stati Generali"
   - "scuola"
+opere:
+  - cappello2011
+  - grion2013
+  - tapia2011
+  - vigilante2012
+  - vigilante2014
 ---
 
 Non ritengo che sia in atto la distruzione della scuola pubblica, come temono quelli che sono contrari alla riforma denominata, un po' pomposamente, la Buona Scuola, così come non mi pare che essa possa cambiare significativamente la scuola pubblica. Mi convincerò che è in atto una vera riforma della scuola italiana quando qualcuno proibirà per legge la lezione frontale e il setting attuale con banchi e sedie in fila; fino ad allora, considererò qualsiasi riforma come un aggiustamento - in senso migliorativo o peggiorativo - che non intacca la sostanza della scuola italiana.

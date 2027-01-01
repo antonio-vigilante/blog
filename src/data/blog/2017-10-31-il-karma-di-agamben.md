@@ -9,6 +9,11 @@ tags:
   - "recensioni"
 description: >
   A proposito di "Karman. Breve trattato sull'azione, la colpa e il gesto" di Giorgio Agamben.
+opere:
+  - foucault2003
+  - gnoli2001
+  - jacobi1895
+  - weil1996-ombra
 ---
 
 1\. _Karman. Breve trattato sull'azione, la colpa e il gesto_ di Giorgio Agamben (Bollati Boringhieri) è una delle non frequenti incursioni della filosofia italiana - di uno dei maggiori filosofi italiani, in questo caso - nel pensiero orientale, al di fuori del settore specialistico (e in Italia ancora quasi allo stato nascente) della filosofia comparata ed interculturale.  

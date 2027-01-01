@@ -7,6 +7,8 @@ tags:
   - Sri Aurobindo
   - note di apprendistato
 description: "L'ignoranza nera di chi non segue che la conoscenza. Vale a dire: di chi pensa che l'Uno annulli il molteplice."
+opere:
+  - aurobindo2011
 ---
 
 

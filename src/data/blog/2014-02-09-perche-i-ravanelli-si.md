@@ -5,6 +5,8 @@ description: "Francesco Pullia segnala questo articolo di Claudio Sabelli Fioret
 tags: 
   - "antispecismo"
   - "vegetarianesimo"
+opere:
+  - mariani2005
 ---
 
 _Francesco Pullia segnala [questo articolo](http://blog.iodonna.it/claudio-sabelli-fioretti/2014/02/08/ma-che-ne-sappiamo-noi-delle-sofferenze-dei-cavoletti/) di Claudio Sabelli Fioretti su_ Io Donna_, che presenta una obiezione non infrequente al vegetarianesimo/veganesimo: perché mangiare i vegetali non sarebbe violenza? Ricordo di aver scritto un post sul tema quasi dieci anni fa sul mio vecchio blog,_ Minimo Karma_. Blog che non è più accessibile per l'improvvisa chiusura del server. Grazie a Web Archive sono riuscito a recuperare il post, che ripropongo, dal momento che la mia posizione sull'argomento non è cambiata._

@@ -7,6 +7,9 @@ tags:
   - "Marcello Bernardi"
   - "pornocrazia"
   - "Silvio Berlusconi"
+opere:
+  - bernardi1977
+  - vigilante2012
 ---
 
 

@@ -7,6 +7,8 @@ tags:
   - scuola
 description: >
    Ho visto il video qualche giorno fa. Un ragazzino con il volto coperto, solo gli occhi scoperti: e lo sguardo da duro. Chi lo riprende resta incredulo e un po’ divertito dal suo atteggiamento di sfida: “Avrai undici anni”. Ci ha preso quasi: ha dodici anni, il bambino che ha partecipato ai disordini di Milano. Le forze dell’ordine lo hanno identificato a scuola e i giornalisti non hanno mancato di diffondere molti particolari su di lui e sulla sua vita; *Open* ha anche intervistato i genitori.
+opere:
+  - merton1959
 ---
 
 Ho visto il video qualche giorno fa. Un ragazzino con il volto coperto, solo gli occhi scoperti: e lo sguardo da duro. Chi lo riprende resta incredulo e un po’ divertito dal suo atteggiamento di sfida: “Avrai undici anni”. Ci ha preso quasi: ha dodici anni, il bambino che ha partecipato ai disordini di Milano. Le forze dell’ordine lo hanno identificato a scuola e i giornalisti non hanno mancato di diffondere molti particolari su di lui e sulla sua vita; *Open* ha anche intervistato i genitori.

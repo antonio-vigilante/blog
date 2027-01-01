@@ -9,6 +9,10 @@ tags:
   - "Papa Francesco"
   - "non umani"
   - "Stato Quotidiano"
+opere:
+  - bergoglio2013
+  - eckhart1997
+  - weil1996-ombra
 ---
 
 E' nota la facilità con cui sui social network si diffondono notizie non controllate e citazioni attribuite con grande leggerezza a questo o quel personaggio, che mai si sarebbe sognato di dire cose simili. In questi giorni ha avuto grande diffusione un presunto appello di Papa Francesco ad evitare la mattanza degli agnelli per Pasqua. Un appello che nasce in realtà interamente da un equivoco. Le parole citate non sono del papa, ma di una associazione animalista che, felicitandosi per le parole dette dal papa in occasione della festa di San Giuseppe - una omelia nella quale ha invitato ad essere custodi del creato -, ha invitato gli italiani a non mangiare agnello per Pasqua.

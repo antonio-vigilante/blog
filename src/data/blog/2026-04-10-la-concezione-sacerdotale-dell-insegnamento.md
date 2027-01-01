@@ -10,6 +10,10 @@ description: >
   base non è mai cambiata: una cattedra, dei banchi (in piano, ad anfiteatro), 
   una lavagna. Dai Babilonesi ad oggi", scrive un docente indignato per il mio 
   libro sulla scuola. Ragioniamo di questa visione della scuola.
+opere:
+  - bresciani1999
+  - brunner1991
+  - lucas1986
 ---
 
 Mi ero ripromesso di tornare sulle reazioni a *Senza cattedra*. C'è, tra tanti commenti indignati, un esercizio di indignazione che merita un discorso a parte, se non altro perché l'autore ha scritto quasi venti righe. Lo lascerò anonimo – chi vuole può leggere la discussione [sulla pagina Facebook de "La ricerca"](https://www.facebook.com/LaRicerca/posts/pfbid0sQsAaXTH3LwEoE7QTcutkXvR1Cvs2yU1aWnivQKyUxE7Qkx1hMx6otYfgX8XYnZSl), che è pubblica – riportando però per intero il suo commento. Eccolo:

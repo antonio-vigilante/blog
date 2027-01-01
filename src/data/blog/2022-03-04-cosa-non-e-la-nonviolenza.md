@@ -7,6 +7,9 @@ tags:
   - Marco Gallarino
   - Simone Weil
 description: Una discussione con Marco Gallarino.
+opere:
+  - gandhi1996
+  - weil1996-radice
 ---
 
 

@@ -7,6 +7,8 @@ tags:
   - scuola
 description: "Ma Meirieu scrive oggi come se Foucault e Bourdieu non fossero mai esistiti. Sembra che non lo sfiori il sospetto che la scuola abbia dei limiti non solo strutturali, ma anche culturali..."
 
+opere:
+  - meirieu2024
 ---
 
 _Chi vuole ancora gli insegnanti?_, chiede Philippe Meirieu, uno dei più influenti pedagogisti francesi, fin dal titolo di un libello tradotto da Enrico Bottero (Armando, Roma 2024, pp. 58). Il titolo francese è _Qui veut encore des professeurs_? Il traduttore spiega che _professeurs_ indica in Meirieu la figura _forte_ di una “persona convinta che fare scuola sia un atto simbolico e politico”, mentre gli _einsegnants_ ne sono la versione depotenziata, “ridotta a compiti meramente esecutivi” (p. 13). Questa distinzione non è facile da adottare in italiano, perché il discorso di Meirieu riguarda chiunque pratichi l’insegnamento, mentre in Italia il termine _professore_ indica solo chi insegna nella scuola secondaria. Bottero traduce dunque _professeurs_ con _insegnanti_, unico termine che comprenda tutti. Ma è una scelta che fa smarrire il senso stesso della domanda del titolo. Che è: chi vuole ancora dei _professori_, e non semplicemente degli _insegnanti_?

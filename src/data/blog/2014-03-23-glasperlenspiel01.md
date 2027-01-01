@@ -4,6 +4,9 @@ pubDatetime: 2014-03-23
 description: "Dunque, amandoti necessariamente del maggiore amore che tu sei capace, necessariamente desideri il più che puoi la felicità propria…"
 tags: 
   - "glasperlenspielen"
+opere:
+  - plotino1992
+  - gnoli2001
 ---
 
 "Dunque, amandoti necessariamente del maggiore amore che tu sei capace, necessariamente desideri il più che puoi la felicità propria; e non potendo mai di gran lunga essere soddisfatto di questo tuo desiderio, che è sommo, resta che tu non possi fuggire per nessun verso di non essere infelice."

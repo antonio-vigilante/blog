@@ -7,6 +7,8 @@ tags:
   - "democrazia"
   - "educazione"
   - "Philippe Meirieu"
+opere:
+  - meirieu2007
 ---
 
 In un libro dal titolo militante - _Pédagogie: le devoir de résister_ (Esf, Issy-les-Moulineaux 2007) - Philippe Meirieu, una delle voci più ascoltate della pedagogie francese, sostiene, sulla scorta di Hannah Arendt, che occorre segnare un confine netto tra infanzia ed età adulta: l'educazione riguarda solo i bambini, non gli adulti; "non si possono educare gli adulti, né trattare i bambini come dei grandi. (...) All'educazione, nella misura in cui si distingue dal fatto di apprendere, bisogna che si possa assegnare un termine" (Arendt, citata a p. 71). Le ragioni di questa separazione sono in ultima analisi politiche: nei totalitarismi gli adulti sono infantilizzati e sottomessi ad un'autorità. Commenta Meirieu:

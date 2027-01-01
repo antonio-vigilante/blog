@@ -7,6 +7,9 @@ tags:
  - Buddhismo
 description: >
   Possiamo davvero conoscere noi stessi? Quando conosciamo noi stessi, lo facciamo direttamente o attraverso altro? È la domanda che Aristotele pone in sogno – ma forse era una visione – a Suhrawardi.  Ed è una domanda che vale la pena di porsi.
+opere:
+  - razavi1997
+  - suhrawardi2000
 ---
 
 Suhrawardi è uno di quei pensatori che mi affascinano da lontano – ah, la metafisica della luce – ma che riesco ad amare poco quando mi ci immergo. Ne *L'angelo purpureo*, una raccolta di scritti curata da Sergio Foti anni fa, trovo più di qualche passo notevole, ma immerso in una foresta simbolica per me irritante. Ma trovo anche un domanda sulla quale varrà la pena di tornare. 

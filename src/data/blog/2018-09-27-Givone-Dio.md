@@ -11,6 +11,8 @@ description: >
   Superati i settant'anni Sergio Givone, che conosciamo come uno dei massimi filosofi italiani, s'accorge d'aver sbagliato mestiere e ci consegna un'enciclica: "Quant'è vero Dio. Perché non possiamo  
   fare a meno della religione" (Solferino, Milano 2018). Il titolo è azzeccato, e davvero rincresce che non sia venuto in mente a qualcuno degli ultimi papi, ai quali non si può rimproverare, tuttavia, 
   di non aver pensato quello che si trova oltre il frontespizio. 
+opere:
+  - givone2018
 ---
 
 Superati i settant'anni Sergio Givone, che conosciamo come uno dei massimi filosofi italiani, s'accorge d'aver sbagliato mestiere e ci consegna un'enciclica: _Quant'è vero Dio. Perché non possiamo fare a meno della religion_e (Solferino, Milano 2018). Il titolo è azzeccato, e davvero rincresce che non sia venuto in mente a qualcuno degli ultimi papi, ai quali non si può rimproverare, tuttavia, di non aver pensato quello che si trova oltre il frontespizio. 

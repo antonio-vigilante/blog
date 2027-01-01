@@ -12,6 +12,8 @@ description: >
   scuola che essi tentano, ricondotto ad una qualche unità in una raccolta, possa contribuire, 
   sia pure in misura minima, alla riflessione sulla scuola che abbiamo e su quella che
   vorremmo o dovremmo creare.
+opere:
+  - vigilante2018
 ---
 
 Ho raccolto gli articoli sulla scuola pubblicati negli ultimi anni - dal 2015 - prevalentemente su _Gli Stati Generali_ in un ebook intitolato _La scuola difficile_, disponibile su tutte le librerie on-line al costo di 3.99 euro ([Amazon](https://www.amazon.it/dp/B09K4W7356/ref=sr_1_4?__mk_it_IT=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1H44RAQW5GI5U&dchild=1&keywords=antonio+Vigilante&qid=1634993368&qsid=258-6025511-1450114&sprefix=antonio+vigilante%2Caps%2C129&sr=8-4&sres=8866812749%2C8834160835%2C8875882916%2CB09K4W7356%2C8867056913%2CB08BL5GFS3%2C8869580032%2CB09CN7C44B%2C8893882795%2CB08DLFR23B%2C8826492239%2C8498607728%2C8879495321%2CB013Q8K79G%2CB08SH1CF6B%2CB013Q8JCTW%2C8822624041%2CB08Y86594P%2CB08G4THL9P%2C882262100X&srpt=ABIS_BOOK), [IBS](https://www.ibs.it/scuola-difficile-ebook-antonio-vigilante/e/9791220859165), [Kobo](https://www.kobo.com/it/it/ebook/la-scuola-difficile)).

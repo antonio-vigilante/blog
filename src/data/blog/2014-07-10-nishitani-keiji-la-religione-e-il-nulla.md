@@ -6,6 +6,8 @@ tags:
   - "buddhismo"
   - "nichilismo"
   - "Nishitani Keiji"
+opere:
+  - nishitani2004
 ---
 
 | [![](/images/nishitani.jpg)](http://4.bp.blogspot.com/-lmfmRjZudP4/U74trTPz38I/AAAAAAAAHjM/BbA4Cn5s4Cw/s1600/nishitani.jpg) |

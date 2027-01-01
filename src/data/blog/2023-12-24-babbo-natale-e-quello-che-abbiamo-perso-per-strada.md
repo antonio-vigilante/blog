@@ -5,6 +5,8 @@ pubDatetime: 2023-12-24
 tags: 
   - Babbo Natale
 description: Babbo Natale e Maria Montessori.
+opere:
+  - montessori2018
 ---
 
 L’ontologia è quella parte della filosofia che si occupa degli enti. Gli enti sono le cose che esistono. L’ontologia si interroga sulle caratteristiche generali degli enti - in soldoni: cos’è una cosa? - ma anche della classificazione degli enti. Proviamo. È evidente che un libro, ad esempio, è diverso da un’opera. Un libro è un oggetto, è questa cosa qui, mentre un’opera può incarnarsi, diciamo così, in diversi libri. Questa Bibbia, edizione 1992, non è _la_ Bibbia. Evidente è che un ciottolo di fiume è diverso da una pietra intagliata: il primo è un ente naturale, il secondo è un ente naturale trasformato dalla nostra azione. E così via.

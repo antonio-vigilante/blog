@@ -14,6 +14,10 @@ description: >
    dalla scena, ascolta le voci ridotte al silenzio – come quelle delle streghe, che affiorano 
    qua e là nei documenti dei processi – e ricostruisce la molteplicità delle vie, la 
    pluralità delle tradizioni alle quali apparteniamo. 
+opere:
+  - benjamin1961
+  - bernardino1989
+  - corsi2013
 ---
 
 Se andate in Piazza del Campo, a Siena, fermatevi un attimo proprio davanti al Palazzo Pubblico. Guardate a terra. Una mattonella ricorda il luogo esatto in cui San Bernardino vi predicò, nel 1427. Possiamo rivivere la scena grazie ad un quadro di Sano di Pietro, nel quale stranamente non c’è molta gente ad ascoltare il santo, anche se sappiamo che la sua predicazione fu un grande evento, e fu scelta Piazza del Campo perché nessuna chiesa avrebbe potuto contenere la gente accorsa. Il santo è su un pulpito in legno; gli ascoltatori, inginocchiati – i maschi rigorosamente separati dalle femmine da un telone rosso – non sono più di qualche decina. 

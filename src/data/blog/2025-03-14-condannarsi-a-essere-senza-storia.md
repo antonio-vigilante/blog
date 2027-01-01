@@ -8,6 +8,8 @@ tags:
   - Indicazioni Nazionali
   - storia
 description: "Pur essendo preparati al peggio, non si può fare a meno di deprimersi leggendo, nei Materiali per il dibattito pubblico sulle Nuove Indicazioni per la scuola dell’infanzia e il primo ciclo di istruzione che il governo ha diffuso, l’affermazione che \"Solo l‘Occidente conosce la Storia\" con la quale si apre la sezione dedicata, appunto, all’insegnamento della storia..."
+opere:
+  - watson1963
 ---
 
 

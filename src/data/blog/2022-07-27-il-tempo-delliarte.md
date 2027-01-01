@@ -13,6 +13,8 @@ description: >
   regolano l’intensità della luce, diffondono musica o consigliano cosa preparare per cena. 
   Ora si stanno sperimentando le applicazioni dell’IA nella creazione di immagini partendo da
   un testo. 
+opere:
+  - disa2022
 ---
 
 In questi ultimi mesi si sta attuando una rivoluzione silenziosa che con ogni probabilità avrà conseguenze notevoli sulla vita di tutti. L’Intelligenza Artificiale (IA) è usata da anni nei settori più vari: dalla salute ai trasporti alla gestione degli elettrodomestici. Sono ormai di uso comune dispositivi di IA che, al solo comando della voce, accendono o regolano l’intensità della luce, diffondono musica o consigliano cosa preparare per cena. Ora si stanno sperimentando le applicazioni dell’IA nella creazione di immagini partendo da un testo. I programmi sono diversi, e alcuni ancora in fase di test: Imagen ([https://imagen.research.google](https://imagen.research.google/)), DALL-E 2 ([https://openai.com/dall-e-2](https://openai.com/dall-e-2/)), e Midjourney ([https://www.midjourney.com](https://www.midjourney.com/)). Imagen non è ancora aperto agli utenti, DALL-E 2 è accessibile solo ad alcuni utenti selezionati, mentre Midjourney da qualche giorno può essere provato da tutti. Le mie osservazioni sono basate sull’uso di Midjoruney. Chi ha avuto modo di testarlo, afferma che i risultati con con DALL-E sono simili per quanto riguarda il livello qualitativo delle immagini, anche se con qualche differenza nello stile.

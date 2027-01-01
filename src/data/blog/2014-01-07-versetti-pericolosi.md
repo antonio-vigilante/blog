@@ -5,6 +5,8 @@ description: "Versetti pericolosi del frate servita Alberto Maggi (Fazi, Roma 20
 tags: 
   - "Alberto Maggi"
   - "cristianesimo"
+opere:
+  - maggi2011
 ---
 
 _Versetti pericolosi_ del frate servita Alberto Maggi (Fazi, Roma 2011) presenta una lettura dei vangeli talmente semplificata da apparire naïf. Gesù era buono: radicalmente buono. E’ venuto ad annunciare il vangelo dell’amore. Ma era, il suo, un messaggio nuovo, perché il Dio degli ebrei, il Dio dell’Antico Testamento, non era un Dio d’amore. Era il Dio della legge, il Dio che giudica e condanna, che separa il puro dall’impuro e che incute paura. I suoi rappresentanti, al tempo di Gesù, sono gli scribi ed i farisei, religiosi zelanti attenti più a rispettare la legge che a rispettare l’uomo.  

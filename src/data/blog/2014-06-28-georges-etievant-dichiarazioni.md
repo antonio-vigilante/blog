@@ -5,6 +5,8 @@ description: "Un vero duro, Georges Etiévant. Il 16 gennaio del 1898 aggredisce
 tags: 
   - "anarchismo"
   - "Georges Etiévant"
+opere:
+  - etievant1898
 ---
 
 | [![](/images/6935341898AnarEtievantCouteau1.jpg)](http://2.bp.blogspot.com/-daekmLm60fc/U65YWPd9vrI/AAAAAAAAHf8/_fAA9oX6J5k/s1600/6935341898AnarEtievantCouteau1.jpg) |

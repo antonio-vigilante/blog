@@ -15,6 +15,8 @@ description:
   di quello che ha voluto chiamare Ministero dell’Istruzione e del Merito; ed il suo
   libro è, a sua volta una sintesi degli argomenti e dei luoghi comuni del discorso di
   destra sulla scuola...
+opere:
+  - valditara2024
 ---
 
  

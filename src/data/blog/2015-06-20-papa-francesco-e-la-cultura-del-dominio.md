@@ -7,6 +7,12 @@ tags:
   - "ecologia"
   - "Papa Francesco"
   - "Gli Stati Generali"
+opere:
+  - bookchin2010
+  - drewermann1981
+  - francesco2015
+  - gesenius1833
+  - whyte1967
 ---
 
 [![](/images/papa_francesco_giubileo.jpg)](http://2.bp.blogspot.com/-3ey9fRWgstg/VYWV2z2XdOI/AAAAAAAAAxs/KnKvfVT-b48/s1600/papa_francesco_giubileo.jpg)

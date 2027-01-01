@@ -13,6 +13,8 @@ tags:
   - femminismo
 description: >
    Una (ri)lettura di *Dio è violent* di Luisa Muraro (Nottetempo, 2012): contro la mistica della violenza che trascende il soggetto, una difesa della nonviolenza responsabile tra Benjamin, Gandhi e Capitini.
+opere:
+  - muraro2012
 ---
 
 *Mi sarebbe piaciuto rileggere, ora che Muraro non c'è più, il suo* Dio è violent, *un librino che mi sembra una sintesi di tutto ciò che in lei ho sempre trovato, diciamo così, discutibile. Non l'ho ritrovato: è un vezzo dei librini quello di non farsi trovare. Ho ritrovato però la recensione che ne feci per il quarto numero di* Educazione Aperta.

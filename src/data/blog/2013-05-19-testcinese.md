@@ -5,6 +5,8 @@ description: "In un post di due mesi fa ponevo il problema della presenza di pi√
 tags: 
   - "Beppe Grillo"
   - "Movimento 5 Stelle"
+opere:
+  - vittorini2000
 ---
 
 | [![](/images/vittorini.jpg)](http://3.bp.blogspot.com/-2cLSQfae068/UZj9np202XI/AAAAAAAABt8/Wt-rJSlYcdo/s1600/vittorini.jpg) |

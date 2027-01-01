@@ -8,6 +8,8 @@ tags:
 description: >
   Il nuovo sindaco di New York, Zohran Mamdani, giura sul Corano. E il ministro Valditara 
   ci resta male.
+opere:
+  - pugliesecarratelli2003
 ---
 
 In un Paese laico nessuno, assumendo un incarico politico, dovrebbe giurare su un testo religioso. Se invece lo si fa, per tradizione, non si può impedire che ognuno giuri sul *proprio* testo sacro: i cristiani sulla Bibbia, nella traduzione che preferiscono, i musulmani sul Corano, i pastafariani sul *Vangelo del Prodigioso Spaghetto Volante*. Per cui c'è davvero poco da dire sul giuramento sul Corano di Zohran Mamdani, il nuovo sindaco di New York, tanto più che la Costituzione degli Stati Uniti afferma che "nessuna prova di fede religiosa sarà mai richiesta come requisito per qualsiasi ufficio o incarico pubblico alle dipendenze degli Stati Uniti" (*no religious Test shall ever be required as a Qualification to any Office or public Trust under the United States*)[^1].

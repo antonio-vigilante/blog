@@ -12,6 +12,8 @@ description: >
   media che si trascrive con una e rovesciata (ə), per superare il sessismo della lingua
   italiana, è oggetto di polemiche anche piuttosto accese, in particolare sui social network.
 
+opere:
+  - pulsatilla2009
 ---
 
 La proposta, avanzata dalla sociolinguista Vera Gheno, di introdurre lo schwa, una vocale media che si trascrive con una e rovesciata (ə), per superare il sessismo della lingua italiana, è oggetto di polemiche anche piuttosto accese, in particolare sui social network. Le obiezioni più violente vengono da chi rigetta i valori che sono dietro la proposta, ma non manca chi la rifiuta in nome della sacralità ed intangibilità della lingua italiana. Io condivido pienamente i valori e non ho alcuna sacra venerazione per la lingua — ritengo piuttosto che la lingua vada presa d’assedio, che ogni singola parola vada interrogata come si fa con un indiziato di reato — ; la mia condizione di persona che ha come madre lingua un dialetto caratterizzato da un uso perfino infestante dello schwa mi suggerisce però qualche considerazione critica.

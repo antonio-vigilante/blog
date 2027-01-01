@@ -12,6 +12,8 @@ tags:
 description: >
   La verità è reazionaria, l'interpretazione è rivoluzionaria. Questo, in sintesi estrema, è il
   messaggio che Gianni Vattimo affida a "Essere e dintorni" (La nave di Teseo, Milano 2018).
+opere:
+  - vattimo2018
 ---
 
  

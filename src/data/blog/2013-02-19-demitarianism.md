@@ -7,6 +7,8 @@ description: >
 tags: 
   - "nonumani"
   - "vegetarianesimo"
+opere:
+  - gpnm2013
 ---
 Chi diventa vegetariano (o vegano) lo fa per une delle tre seguenti ragioni: perché ritiene che la vita non umana abbia valore, e che sfruttare, torturare e distruggere miliardi di vite animali sia un crimine; perché considera la dieta carnea dannosa per la salute; perché pensa che la dieta ricca di proteine animali dei paesi ricchi sia una delle cause della fame diffusa nei paesi poveri. La prima ragione è etica, la seconda salutistica, la terza politica. Nel primo caso si tratta di fare qualcosa per gli animali, nel secondo di fare qualcosa per se stessi, nel terzo di fare qualcosa per l'umanità. Naturalmente, una ragione non esclude l'altra, e si può essere vegetariani al tempo stesso per ragioni etiche, salutistiche e politiche.
 

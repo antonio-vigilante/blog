@@ -10,6 +10,8 @@ description: >
    Satyagraha, lo sappiamo, è forza della Verità. Ma il termine agraha (आग्रह) in sanscrito ha diverse sfumature: indica una forte adesione a qualcosa, la fermezza, 
    la determinazione, ma anche l’ostinazione ottusa. La nonviolenza è esposta a questo rischio: essere la fanatica adesione a una costellazione di valori e di idee 
    che si considerano come Verità, con la maiuscola, e che in quanto tali sono sottratti a qualsiasi discussione critica. 
+opere:
+  - turcke1991
 ---
 
 Carissimi,

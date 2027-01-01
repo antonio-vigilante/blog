@@ -9,6 +9,8 @@ description: >
   miei devoti, e figli spirituali, quali per non degenerare confusione li facevo dividere in più Congregazioni in alcune stanze secrete della mia casa in un'ora a ciò destinata, dopo una breve orazione 
   che facevo loro in lode della carità carnale, spenti i lumi li facevo congiungere insieme, e ciò senza scrupolo d'incorrere in peccato, anzi **fare atto meritorio ogni volta che si reiterava la copola, 
   stante loro la partecipazione del dono di castità comunicatomi da Dio..."
+opere:
+  - vigilante2006
 ---
 Il 12 luglio del 1615 a Roma, nella chiesa della Minerva, una terziaria francescana di quarant'anni confessa davanti agli inquisitori "di aver fatto ridotto di molte persone dell'uno, e l'altro sesso miei devoti, e figli spirituali, quali per non degenerare confusione li facevo dividere in più Congregazioni in alcune stanze secrete della mia casa in un'ora a ciò destinata, dopo una breve orazione che facevo loro in lode della carità carnale, spenti i lumi li facevo congiungere insieme, e ciò senza scrupolo d'incorrere in peccato, anzi **fare atto meritorio ogni volta che si reiterava la copola, stante loro la partecipazione del dono di castità comunicatomi da Dio**..." [^1].
 

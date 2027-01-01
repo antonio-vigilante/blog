@@ -9,6 +9,11 @@ tags:
   - musei
 description: >
    Ho visitato i musei viennesi, questa estate, leggendo in parallelo Antichi Maestri di Thomas Bernhard, la storia di un ottantenne, Reger, che di fronte all’Uomo dalla barba bianca di Tintoretto (in una inesistente Sala Bordone del Kunsthistorisches Museum) rovescia un denso fluido corrosivo di parole sulla cara vecchia cultura austriaca, senza fermarsi lì: è nota, del libro, la definizione – esatta, direi – di Heidegger come “Imbecille delle Prealpi”. Alla quarta ora di permanenza al Kunsthistorisches non ho potuto fare a meno di pensare a questo passo...
+opere:
+  - bernhard1992
+  - giovannelli2014
+  - groddeck2002
+  - segantini1910
 ---
 
  Ho visitato i musei viennesi, questa estate, leggendo in parallelo *Antichi Maestri* di Thomas Bernhard, la storia di un ottantenne, Reger, che di fronte all’*Uomo dalla barba bianca* di Tintoretto (in una inesistente Sala Bordone del Kunsthistorisches Museum) rovescia un denso fluido corrosivo di parole sulla cara vecchia cultura austriaca, senza fermarsi lì: è nota, del libro, la definizione – esatta, direi – di Heidegger come “Imbecille delle Prealpi”. Alla quarta ora di permanenza al Kunsthistorisches non ho potuto fare a meno di pensare a questo passo:

@@ -8,6 +8,11 @@ description: >
   Pur con le migliori intenzioni, il papa non riesce a far di meglio che far rientrare don Lorenzo nello schema caritativo. Il Priore s'è preso cura dei poveri realizzando il "volto materno e premuroso" 
   della Chiesa. Siamo a un passo dalla santificazione-addomesticamento. Il papa vola fino a Barbiana per dire che don Milani s'è preso cura dei poveri, mentre da cinquant'anni don Milani attendeva che 
   si dicesse che prendersi cura dei poveri in modo cristiano significa insegnar loro la lotta di classe. 
+opere:
+  - gallino2012
+  - giovannidellacroce2001
+  - milani1988
+  - milani2017
 ---
 
 Nel marzo del 1960, durante la traslazione della tomba di Alessandro Manzoni, accadde un mezzo miracolo: la tomba apparve apparve stranamente illuminata, anzi sprigionante luce. Fu un mezzo miracolo, e non un miracolo completo, perché qualcuno ebbe il buon senso di far notare che si trattava del riflesso di un raggio solare sulla teca di cristallo, e qualche altro ebbe il buon senso di ascoltarlo. Ciò non impedì, com'è naturale in Italia, che da più parti si invocasse la beatificazione dello scrittore. Chiedendo all'amico giornalista Giorgio Pecorini di procurargli una foto del corpo mummificato dello scrittore, che incuriosiva i ragazzi di Barbiana, don Lorenzo Milani ragiona divertito sulle conseguenze della santificazione: "Hai mai pensato che immenso sfalsamento avverrebbe a tutto il romanzo se i gesuiti facessero la follia di santificarne l'autore? Nel giro di pochi decenni i ragazzi costretti fin dall'infanzia a dire le preghierine al Santo Romanziere protettore delle scuole lo vedrebbero sempre in aureola anche quando descrive la peste e non gli crederebbero più una parola. Tragico destino di chi vien dalla Chiesa benedetto e consacrato. Motivo profondo per cui bisogna sempre parlare sboccatamente e ineducatamente e farsi odiare quanto occorre per essere almeno presi sul serio" [^1].

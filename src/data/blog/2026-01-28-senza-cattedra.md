@@ -7,6 +7,8 @@ tags:
  - scuola
 description: >
    E' uscito "Senza cattedra. La scuola  possibile" (Loescher), il mio ultimo libro.
+opere:
+  - vigilante2026
 ---
 
 ![](/images/post/2026/senzacattedra.jpeg)

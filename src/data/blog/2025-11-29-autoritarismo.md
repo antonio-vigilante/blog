@@ -16,6 +16,10 @@ description: >
   tutto sia di aver letto che di aver recensito. Non ho la minima idea di dove sia uscita la 
   recensione. Ma mi sembra interessante per individuare le prime radici di quella connivenza 
   tra pessima pedagogia e pessima politica i cui frutti stiamo soffrendo oggi.
+opere:
+  - holderlin1993
+  - pati2008
+  - rousseau1997
 ---
 
 Qualche giorno fa Ermes ha disseppellito nel mio studio un vecchio cd-rom blu. C'è dentro un bel po' di roba di vent'anni fa: appunti, foto, libri, discussioni. Un piccolo baule dal passato. Tra le cose riaffiorate, c'è questa recensione di un libro che ho dimenticato del tutto sia di aver letto che di aver recensito. Non ho la minima idea di dove sia uscita la recensione. Ma mi sembra interessante per individuare le prime radici di quella connivenza tra pessima pedagogia e pessima politica i cui frutti stiamo soffrendo oggi.

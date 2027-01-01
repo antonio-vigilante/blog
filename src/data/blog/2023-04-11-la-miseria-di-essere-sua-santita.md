@@ -6,6 +6,8 @@ tags:
   - Buddhismo
   - Dalai Lama"
 description: Ogni Sua Santità è una offesa alla comune, fragile, santissima nostra umanità.
+opere:
+  - mahasaya1993
 ---
 
 La bizzarra - no: disgustosa - uscita del Dalai Lama, che chiede a un bambino di succhiargli la lingua dopo averlo baciato, può apparire come l'evidente manifestazione del decadimento mentale di un uomo in età particolarmente avanzata o la dimostrazione che una certa corruzione morale esiste anche nel buddhismo, che da noi, chissà perché, gode di buona stampa. Non così per i fedeli italiani, che essendo dei convertiti hanno, dei convertiti, lo zelo e il fanatismo (ah, Papini!). Uno di questi spiegava su un social che il Dalai Lama, bontà sua, è come un bambino, e quel gesto va dunque considerato nulla più che un gioco infantile. Infantile: e dunque innocente. Forse perfino poetico.

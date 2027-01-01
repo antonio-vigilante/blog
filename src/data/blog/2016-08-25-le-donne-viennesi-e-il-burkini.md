@@ -11,6 +11,8 @@ description: >
   Non per rivendicare quella condizione, ma per riflettere sul fatto che, per quanto la cosa possa sembrarci strana, in alcuni contesti sociali e culturali uomini e donne - anche colti, razionali, 
   "evoluti" - possono trovare assolutamente normale che una donna faccia il bagno interamente coperta. E quando smettono di considerarlo normale, non è spesso perché la cultura ha aperto loro la mente, ma 
   perché i cambiamenti economici hanno travolto le vecchie forme di vita.
+opere:
+  - zweig1954
 ---
 
 Se volessimo individuare il momento - il tempo e il luogo - più alto della civiltà europea contemporanea, pochi luoghi potrebbero sembrare più adatti della Vienna dell'inizio del secolo scorso. E' il tempo e il luogo della psicoanalisi di Sigmund Freud, della grande musica di Brahms, Mahler, Schoenberg, della grande scrittura di Hofmannstahl e Kraus, della grande pittura di Klimt e della Secessione viennese. Una civiltà raffinatissima, razionale, ottimistica. Una civiltà che come poche altre, nella storia, tiene in conto il teatro, la scrittura, l'arte, la musica.

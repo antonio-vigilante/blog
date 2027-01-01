@@ -11,6 +11,9 @@ description: >
   lepre. Al momento di dividersi le prede, il leone chiede al lupo di attribuire a ciascuno la sua 
   parte. Il lupo attribuisce al leone il bue, poiché è più grande, a sé stesso la capra e alla volpe la 
   lepre. Ma il leone non è d'accordo: e sbrana il lupo.
+opere:
+  - nishitani2005
+  - rumi2016
 ---
 
 Un leone, un lupo e una volpe vanno a caccia insieme. Catturano e uccidono un bue, una capra e una lepre. Al momento di dividersi le prede, il leone chiede al lupo di attribuire a ciascuno la sua parte. Il lupo attribuisce al leone il bue, poiché è più grande, a sé stesso la capra e alla volpe la lepre. Ma il leone non è d'accordo: e sbrana il lupo.

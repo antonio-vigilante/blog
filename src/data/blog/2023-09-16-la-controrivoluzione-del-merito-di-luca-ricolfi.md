@@ -7,6 +7,8 @@ tags:
   - merito
   - scuola
 description: A proposito di "La rivoluzione del merito" di Luca Ricolfi (Rizzoli).
+opere:
+  - ricolfi2023
 ---
 
 _Morta la meritocrazia, ritorna il merito_. Si potrebbe sintetizzare così _La rivoluzione del merito_ di Luca Ricolfi (Rizzoli, Milano 2023). La meritocrazia è, per Ricolfi, una ideologia, e come ogni ideologia ha i suoi limiti concettuali e le sue contraddizioni pratiche. Cosa c’è dietro il merito? Almeno tre fattori: l’ambiente socio-economico, la dotazione genetica e lo sforzo personale. Ora, è evidente che i primi due fattori non comportano alcun merito reale e derivano dalla semplice fortuna. Quanto al terzo, si può considerare una qualità non diversa dalle altre, e come le altre indipendente da noi. Alcuni hanno una grande forza di volontà, senza che averla si possa considerare ragione di merito (come non lo è essere belli o intelligenti). In una società organizzata secondo l’ideologia meritocratica ognuno riceve dalla società solo ciò che gli spetta in base ai suoi soli meriti; il problema però è come isolare questo merito individuale da fattori come le doti naturali e l’origine sociale. Per neutralizzare quest’ultima, ad esempio, bisognerebbe imporre un’altissima tassa di successione o, addirittura, togliere ai genitori la responsabilità dell’educazione dei figli affinché tutti, educati dallo Stato, abbiano lo stesso livello culturale di partenza. In altri termini, l’ideologia meritocratica o è irrealizzabile o è realizzabile in società dai netti caratteri distopici.

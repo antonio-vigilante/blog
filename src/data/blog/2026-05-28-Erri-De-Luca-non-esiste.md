@@ -8,6 +8,8 @@ tags:
   - genocidio
 description: > 
   Non c'è nulla di male a essere sionisti. E non c'è alcun genocidio a Gaza. È, in estrema sintesi, quello che ha detto Erri De Luca in una intervista al quotidiano israeliano *Israel Hayom*, rilasciata a Roma prima della sua partecipazione all'International Writers Festival a Mishkenot Sha'ananim, a Gerusalemme. Un gesto naturalmente politico: "un atto di allineamento morale contro i venti prevalenti" (*an act of moral alignment against the prevailing winds*), ha scritto l'intervistatore, Omer Lachmanovitch. Si può discutere che sia controcorrente, ma soprattutto che sia morale. Ma vediamo intanto con chi sta parlando, De Luca. 
+opere:
+  - grossman2022
 ---
 
 Non c'è nulla di male a essere sionisti. E non c'è alcun genocidio a Gaza. È, in estrema sintesi, quello che ha detto Erri De Luca in [una intervista al quotidiano israeliano *Israel Hayom*](https://www.israelhayom.com/2026/05/20/erri-de-luca-defies-europes-anti-israel-literary-tide-genocide-it-is-a-distortion/), rilasciata a Roma prima della sua partecipazione all'International Writers Festival a Mishkenot Sha'ananim, a Gerusalemme. Un gesto naturalmente politico: "un atto di allineamento morale contro i venti prevalenti" (*an act of moral alignment against the prevailing winds*), ha scritto l'intervistatore, Omer Lachmanovitch. Si può discutere che sia controcorrente, ma soprattutto che sia morale. Ma vediamo intanto con chi sta parlando, De Luca. 

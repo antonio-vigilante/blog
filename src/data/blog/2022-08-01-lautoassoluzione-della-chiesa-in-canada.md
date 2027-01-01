@@ -9,6 +9,8 @@ tags:
 description: >
   Papa Francesco in Canada chiede perdono per le violenze nelle scuole residenziali. 
   Ma senza ammettere alcuna responabilità istituzionale della Chiesa.
+opere:
+  - losurdo1999
 ---
 
 Tra gli ultimi decenni dell’Ottocento e gli anni Novanta del secolo scorso il governo canadese ha costretto i bambini appartenenti a famiglie di nativi americani a frequentare un sistema di scuole gestito da diverse Chiese cristiane, l’Indian residential school system. Il compito di queste scuole era quello di far sì che i bambini dimenticassero la loro cultura di origine e venissero formati secondo la cultura e la religione dominante. Questa violenza culturale, già terribile, è tuttavia solo parte della violenza che questi bambini si trovarono a subire. Sequestrati alle famiglie, sottoposti a maltrattamenti ed abusi sessuali, sterilizzati, racchiusi in edifici malsani, tenuti in condizioni igieniche precarie, migliaia di questi bambini - in alcuni periodi addirittura più della metà degli ospiti - hanno perso la vita negli anni in queste scuole più simili a lager che a istituzioni educative. Quelli che sono sopravvissuti hanno trovato, a partire dagli anni Sessanta del secolo scorso, la forza per denunciare ciò che hanno subito ed avviare le ricerche su quello che appare come un vero genocidio.

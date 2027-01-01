@@ -6,6 +6,8 @@ tags:
  - Ernesto Galli della Loggia
  - Luigi Suali
 description: L'orientalismo come "eccellenza italiana".
+opere:
+  - formichi1925
 ---
 
 Scriveva nel 1918 il grande orientalista Luigi Suali nella sua _Introduzione allo studio della filosofia indiana_ (Mattei & C., Pavia, p. 3):

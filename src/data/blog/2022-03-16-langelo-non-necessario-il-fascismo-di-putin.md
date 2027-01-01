@@ -15,6 +15,14 @@ description: >
   con Ėduard Limonov, del nazionalboscevismo, è ora per molti senz'altro l'ideologo di
   Putin. Definizione forse eccessiva; certo è che Putin trae molta ispirazione, diciamo
   così, da quello che scrive.
+opere:
+  - carrere2012
+  - dugin2017
+  - mosse1985
+  - mussolini1932
+  - shayegan2015
+  - weininger2012
+  - zola2016
 ---
 
 ## Tolstoj

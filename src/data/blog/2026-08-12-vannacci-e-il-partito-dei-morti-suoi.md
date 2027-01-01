@@ -9,6 +9,8 @@ tags:
   - fascismo
 description: >
    Al centro della Base Ideologica e Programmatica di Futuro Nazionale c’è la confessione di una passione che sospettavamo nel generale e nei suoi: la necrofilia.
+opere:
+  - lewis2026
 ---
 
 Chi credeva che Vannacci sarebbe andato avanti con i video generati dall’Intelligenza Artificiale in cui si cala con supremo sprezzo del ridicolo nei panni di un antico romano deve ricredersi. Abbiamo il programma. Anzi: la Base Ideologica e Programmatica, abbreviata in B.I.P., che casualmente è il suono che fa l’elettroencefalogramma piatto. Per la precisione abbiamo mezza B.I.P. Farne una intera costava troppa fatica. Uscirà a puntate: del resto anche i grandi romanzi russi dell’Ottocento sono usciti così.

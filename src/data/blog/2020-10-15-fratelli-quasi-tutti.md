@@ -11,6 +11,8 @@ description: >
   Accogliendo pienamente l’eredità di Giovanni Paolo II e di papa Ratzinger, papa Francesco 
   non riesce a vedere nel pensiero laico, ateo, agnostico, relativista, insomma nel pensiero 
   che discute i fondamenti della sua fede, null’altro che una minaccia per la civiltà.
+opere:
+  - tolstoj1894
 ---
 
 _Fratelli tutti_, la nuova enciclica di papa Francesco, dice molte cose belle, buone e giuste. Dice che siamo tutti fratelli, e dobbiamo considerarci e trattarci come tali: e che dunque va condannata la disuguaglianza che constatiamo dolorosamente sia nel nostro Paese che nel mondo.

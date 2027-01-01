@@ -14,6 +14,8 @@ description: >
   soprattutto con i più giovani, sarà tutt’altro che facile; prevarranno il fastidio, l’impressione di fare qualcosa di insolito, forse 
   anche la paura. Superata questa difficoltà iniziale, ci si abituerà progressivamente all’intensità di questi confronti, che 
   rispondono ad un bisogno reale di consistere, di andare a fondo nella propria vita.
+opere:
+  - tolstoj2000
 ---
 
 

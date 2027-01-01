@@ -9,6 +9,8 @@ description: >
   Proprio perché le relazioni quotidiane sono improntate alla comune utilizzabilità, al rimando significativo, al quale è funzionale il sistema dei ruoli e degli status, è profondamente disturbante un 
   gesto scenico che proponga, anche, un diverso modo di concepire la relazione, e denunci la vacuità del ruolo dell'attore e dello spettatore. Non c'è da attendersi che un artigianato delle relazioni sia 
   facile e susciti consensi. E tuttavia è necessario.
+opere:
+  - heidegger1976
 ---
 
 Ho partecipato alla Corte dei Miracoli di Siena all'_Andrej. L'assenza di sé_ di [**Francesco Chiantese**](https://www.francescochiantese.it/). Dico _partecipato_ perché di questo si è trattato, e non di un _assistere_. Una stanza, al centro due sedie rosse e una tela, intorno, in uno stretto cerchio, il pubblico. Andrej è Andrej Rublëv, il pittore di icone russo, ma anche Andrei Tarkovsky, che all'artista ha dedicato uno dei suoi film migliori. Chiantese è in scena da solo, due voci fuori campo e un raggio di luce che di tanto in tanto trafigge il buio. Le voci lo interrogano, lo ammoniscono, lo inquietano. Finché giunge la sua, di voce. Che dice, tra l'altro: "Le cose belle non dicono. Le cose belle sono".

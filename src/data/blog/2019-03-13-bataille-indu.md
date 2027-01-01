@@ -8,6 +8,8 @@ tags:
 description: >
   Non si può fare a meno di notare che, se è vero che i libri indù (quali?) sono pesanti e dispersivi, 
   Bataille ha scritto un libro indù.
+opere:
+  - bataille2002
 ---
 
 "Le credenze degli Indù e dei buddisti (sic) attribuiscono un'anima agli animali...".  

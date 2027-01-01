@@ -11,6 +11,8 @@ description: >
   Gli sviluppi della scienza e della tecnica ci pongono di fronte di continuo a nuove domande, che 
   mettono a dura prova le nostre convinzioni. Quello che non è, che non può essere legittimo è fare le 
   guerre ideologiche sulla pelle di chi sta soffrendo. 
+opere:
+  - storiadidavide2009
 ---
 
 Il 28 aprile 2008 è nato mio nipote Davide. Fu subito chiaro cose non erano andate granché bene. Con il passare delle ore i problemi presero forma in tre parole: sindrome di Potter. Non ne avevamo mai sentito parlare. Facemmo una ricerca in rete, e la tragedia si mostrò in tutta la sua crudezza. La sindrome di Potter, afferma l’Organizzazione Mondiale della Sanità, è incompatibile con la vita. “Prognosi costantemente infausta”: vuol dire che i bambini con sindrome di Potter muoiono. Sempre.

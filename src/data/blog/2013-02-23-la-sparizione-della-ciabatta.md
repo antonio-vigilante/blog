@@ -8,6 +8,11 @@ tags:
  - Candrakīrti
 description: >
  A proposito del  _Manifesto del nuovo realismo_ di Maurizio Ferraris.
+opere:
+  - ferraris2012
+  - gnoli2004
+  - rensi1925
+  - vigilante2004
 ---
 
 Nel 1925 compare un libro che appare quasi un corpo estraneo nel contesto filosofico del tempo: _Realismo_, di Giuseppe Rensi. Dopo una giovinezza di impegno politico socialista, l’autore si era dato agli studi filosofici aderendo al neoidealismo, pur nella direzione di un idealismo trascendente ispirato alla filosofia di Royce. La prima guerra mondiale aveva però mandato in crisi le sue certezze filosofiche, spingendolo verso lo scetticismo: del 1919 sono i _Lineamenti di una filosofia scettica_. Il realismo è il passo ulteriore nel suo rovesciamento delle posizioni idealistiche. Vi sono, sosteneva, un vecchio ed un nuovo spirito della filosofia, che attraversano tutta la sua storia. Lo spirito vecchio è quello che non sa distinguere i fatti dalla fantasia, la realtà dalla coscienza; lo spirito nuovo è quello che sa che un conto è la realtà, un altro le rappresentazioni psichiche. Nel mondo greco – ed è una lettura interessante – è _vecchio_ lo spirito socratico-platonico, mentre _nuovo_ è il relativismo della Sofistica. E vecchio è, naturalmente, il neoidealismo crociano e gentiliano. Di più: esso rappresenta l’Italia peggiore, l’Italia servile e smidollata che è il risultato di secoli di dominazioni. L’alternativa tra realismo ed idealismo era dunque alternativa tra Italia vecchia e nuova:

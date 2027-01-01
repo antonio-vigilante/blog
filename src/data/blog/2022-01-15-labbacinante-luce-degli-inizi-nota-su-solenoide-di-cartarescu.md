@@ -7,6 +7,8 @@ tags:
   - letteratura
   - recensioni
 description: 'Un uomo sui cinquantacinque anni, con gli occhiali spessi, il volto serio, il capo sollevato a guardare qualcosa che è in alto. Davanti a lui un bambino sui dieci anni, che guarda dritto nell’obiettivo della fotocamera. L’uomo regge un cartello su cui è scritto: “Unità con tutti per sempre”.'
+opere:
+  - cartarescu2021
 ---
 
 Nota: Questo articolo contiene anticipazioni sulla trama di _Solenoide_.

@@ -13,6 +13,8 @@ description: >
   essi sono già, almeno in parte, trascesi. Ma leggendo il romanzo  (che è del 1978, il periodo della
   rottura dei rapporti tra Albania e Cina, con il conseguente isolamento del paese) si ha anche la
   sensazione che il vero bersaglio di Kadare sia un altro.
+opere:
+  - kanun2016
 ---
 
 "Per l'albanese della montagna la catena di sangue e dei gradi di parentela si prolunga fino all'infinito", recita all'articolo 101 il _Kanun_, l'onnipervasivo codice giuridico-morale degli albanesi dell'altopiano del nord [^1]. Questa continuità, che dà profondità storica e radicamento alla vita individuale, si converte in una infinita scia di sangue: perché il Kanun stabilisce, ancora, che in caso di omicidio, la famiglia della vittima ha il dovere di vendicare il _sangue_ del parente ucciso, secondo rigorose norme rituali; a sua volta, la vendetta andrà vendicata, e così via: all'infinito, appunto. Ed è così che un omicidio diventa una mattanza senza fine.

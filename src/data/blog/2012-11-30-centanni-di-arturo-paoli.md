@@ -7,6 +7,8 @@ tags:
   - cristianesimo
   - nonviolenza
 description: Il Dio che è nei poveri.
+opere:
+  - paoli1994
 ---
 
 ![](/images/paoli.jpg)

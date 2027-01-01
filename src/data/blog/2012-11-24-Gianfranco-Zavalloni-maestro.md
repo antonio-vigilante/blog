@@ -6,6 +6,9 @@ tags:
   - Gianfranco Zavalloni
 description: Un ricordo dell'autore de "La pedagogia della lumaca"
 draft: false
+opere:
+  - zavalloni2010-contadini
+  - zavalloni2010-lumaca
 ---
 
 _In anteprima un ricordo di Gianfranco Zavalloni che uscirà nel prossimo numero di_ Educazione Democratica _(gennaio 2013)._

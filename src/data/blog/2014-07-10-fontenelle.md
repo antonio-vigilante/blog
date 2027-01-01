@@ -5,6 +5,9 @@ description: "Come già fecero tanti prima di lui, e come tanti altri faranno do
 tags: 
   - "Fontenelle"
   - "utopie"
+opere:
+  - banier1741
+  - fontenelle1768
 ---
 
 | [![](/images/lahontan.jpg)](http://3.bp.blogspot.com/-ucr-QnCSNBY/U74p6ikun7I/AAAAAAAAHjA/UzAoIPSbEWg/s1600/lahontan.jpg) |

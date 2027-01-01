@@ -5,6 +5,9 @@ description: "Alcuni anonimi hanno creato un gruppo in difesa della sperimentazi
 tags: 
   - "antispecismo"
   - "sperimentazione-animale"
+opere:
+  - dhammapada1990
+  - singer2010
 ---
 
 Alcuni anonimi hanno creato un gruppo in difesa della sperimentazione animale scegliendosi come nome nientemeno che _Resistenza Razionale_. Nel loro blog trovo [un articolo sul "cortocircuito logico dell'antispecismo"](http://difesasperimentazioneanimale.wordpress.com/2013/10/16/il-cortocircuito-logico-dellantispecismo/) cui proverò a rispondere, non prima però di aver fatto qualche osservazione preliminare. Gli autori del blog, che preferiscono restare anonimi per via, dicono, delle minacce degli animalisti, scrivono: "Noi siamo assolutamente persuasi di avere dalla nostra i fatti scientifici, e con strumenti del genere nelle mani si vince sempre". Una convinzione piuttosto ingenua, sia perché si può discutere a lungo di cosa siano i _fatti scientifici_, sia soprattutto perché le questioni morali non sono riconducibili ai fatti scientifici, qualunque cosa siano.

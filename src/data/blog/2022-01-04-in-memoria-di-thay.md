@@ -9,6 +9,8 @@ description:
    Non sorprende il successo di Thay in Occidente. Il suo buddhismo impegnato, che ha meriti politici e sociali immensi, 
    ha percorso lo stesso tragitto del cristianesimo, che da austero s'è fatto gioioso; e il rischio di banalizzazione 
    è lo stesso, appunto, cui si espone il Cristo amico di tutti che le chiese vendono nei grandi magazzini religiosi.
+opere:
+  - thichnhathanh1989
 ---
 
 Quello di Thich Nhat Hanh è un buddhismo senza _nibbida_. I sutra insegnano che bisogna provare disgusto, _nibbida_ appunto, nei confronti delle nostre sensazioni, del nostro corpo, delle nostre percezioni, della nostra stessa coscienza (_Anattalakkhana Sutta_, SN 22, 59). Si potrebbe tradurre — poiché il disgusto è una forma di avversione, e l'avversione non è un fattore di risveglio — indifferenza; si tratta del distacco che viene dal non provare più alcun attaccamento verso qualcosa. Un lettore occidentale non può che esserne sconcertato. Indifferenza verso le sensazioni? Verso il corpo? Perfino verso la coscienza, il nostro sacro _cogito_? È una cosa inaudita; e il traduttore pudicamente renderà con “sereno disincanto”.  

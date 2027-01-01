@@ -14,6 +14,8 @@ description: >
   elementi cosi prosaici e antiestetici, oppure può fare poesia della siepe e del sacchetto di plastica, della luna e dell'aereo. E questo realismo poetico - perché dire il reale oggi significa dire la 
   discarica non meno del bosco - può prendere provocatoriamente la direzione della ricerca di una nuova bellezza, che nasca dall'incontro della siepe con il sacchetto di plastica (si pensi alla scena 
   del sacchetto di plastica, appunto, nel film _American Beauty_ di Sam Mendes) oppure farsi strumento di denuncia e di cambiamento. E' quest'ultima la via della ecopoesia.
+opere:
+  - darcangelo2017
 ---
 
 Seduto su un colle, il poeta si abbandona a considerazioni sull'infinito contemplando una siepe, oppure interroga la luna, che si staglia in un cielo intatto. Ma che accade se, dando uno sguardo alla siepe, vi trova impigliato un sacchetto di plastica, oppure al di là di essa scorge una discarica? Che accade se il suo solitario colloquio con la luna è disturbato dal passaggio di un volo di linea? Non ha che due possibilità. Può fingere di non vedere, rattristandosi magari per la sfortuna di essere nato in tempi in cui la pura contemplazione della natura e del paesaggio è contrastata da elementi cosi prosaici e antiestetici, oppure può fare poesia della siepe e del sacchetto di plastica, della luna e dell'aereo. E questo realismo poetico - perché dire il reale oggi significa dire la discarica non meno del bosco - può prendere provocatoriamente la direzione della ricerca di una nuova bellezza, che nasca dall'incontro della siepe con il sacchetto di plastica (si pensi alla scena del sacchetto di plastica, appunto, nel film _American Beauty_ di Sam Mendes) oppure farsi strumento di denuncia e di cambiamento.  

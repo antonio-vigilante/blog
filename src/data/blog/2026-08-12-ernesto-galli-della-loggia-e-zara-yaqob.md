@@ -9,6 +9,8 @@ tags:
   - uguaglianza
 description: >
    Ernesto Galli Della Loggia afferma in un’intervista a “Libero” che: “Non è sempre vero che tutti gli uomini sono uguali e che tutti hanno il diritto a immigrare; dirlo non è razzista”. Gli faccio rispondere da Zara Yaqob ዘርአ:ያዕቆብ, filosofo etiope del Quattrocento avanti di qualche secolo rispetto all’illuminismo europeo.
+opere:
+  - yaqob2024
 ---
 
 Ernesto Galli Della Loggia afferma in un’intervista a “Libero” che: “Non è sempre vero che tutti gli uomini sono uguali e che tutti hanno il diritto a immigrare; dirlo non è razzista”.

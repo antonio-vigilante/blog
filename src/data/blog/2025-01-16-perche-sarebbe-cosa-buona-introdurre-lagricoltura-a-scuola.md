@@ -7,6 +7,8 @@ tags:
   - agricoltura
 description: "Vorrei provare ora a spiegare, senza speranza di un successo migliore, perché ritengo che sarebbe cosa buona e giusta, oltre che urgente, introdurre lo studio e la pratica dell’agricoltura nella scuola dell’obbligo..." 
 
+opere:
+  - condorcet1966
 ---
 
 Sarebbe interessante e utile – forse deprimente, però – raccontare l’identità e la storia della scuola italiana attraverso quei documenti particolari che sono le note in condotta. Ne ricordo una in particolare, perché ne seguì un’accesa discussione con il preside. Avevo un’ora di supplenza in una classe non mia. E sul registro, allora cartaceo, un collega avvisava gli studenti che “se non vogliono studiare, *possono andare a lavorare la terra*”. Si trattava di una variante della nota surreale, e tuttavia non infrequente: “La classe disturba la lezione”. Ma si era in un paesino agricolo dell’alto Tavoliere e il lavoro della terra dava da mangiare a quasi tutte le famiglie di quegli studenti. Con quella nota il collega poneva un contrasto tra scuola e famiglia, tra scuola e comunità, tra scuola e contesto sociale ed economico di cui provai a spiegare al preside la gravità, senza troppo successo.

@@ -7,6 +7,8 @@ tags:
   - educazione
   - scuola
 description: Come nasce la scuola moderna.
+opere:
+  - comenio1952
 ---
 
 Se si cercano le radici della _religione della scuola_, bisogna rileggere la _Didactica Magna_ di Comenio, opera che ha una importanza centrale nella nascita della pedagogia moderna.

@@ -9,6 +9,9 @@ description: >
   parole con cui chiude un suo scritto del 1882: "malfattori come siamo, prepariamo per quelli che nasceranno: pane, uguaglianza, libertà, giustizia morale. Ci riusciremo? Un giorno lo registrerà la 
   storia" (p. 338). La storia è andata in un'altra direzione. Capitalismo e comunismo si sono divisi il mondo, poi il primo ha scalzato il secondo. Le caste continuano. Ma la storia non è finita, 
   contrariamente a quello che pensava Samuel Huntington. E non è escluso che alla fine ad aver ragione saranno quei malfattori che reclamavano uguaglianza e libertà per tutti.
+opere:
+  - crisetti2015
+  - dizionario2003
 ---
 
 "Se c'è una cosa che va riconosciuta agli anarchici - scrive Maurizio Maggiani nel _Romanzo della una nazione_ - è la memoria lunga. Tengono una memoria perfino tignosa di ogni cosa". E' vero, in generale. In qualche caso, anche questa memoria lunga ha qualche falla. Carmelo Palladino, ad esempio. Nelle storie del movimento anarchico italiano il suo nome appare di sfuggita, e nel _Dizionario biografico degli anarchici italiani_ (BFS, Pisa 2003-2004, 2 voll.) manca del tutto. Va un po' meglio se si considera la cosiddetta storia locale. Di lui si ricorda Michele Magno, storico, sindacalista e deputato comunista di Manfredonia, nel suo libro _La Capitanata dalla transumanza al capitalismo agrario_ (1975), attuando anche un primo importante sondaggio negli archivi. 

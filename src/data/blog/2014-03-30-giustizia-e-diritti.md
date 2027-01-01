@@ -5,6 +5,8 @@ description: "La giustizia, scrive Simone Weil, consiste \"nel vigilare che non 
 tags: 
   - "etica"
   - "Simone Weil"
+opere:
+  - weil2012
 ---
 
 La giustizia, scrive Simone Weil, consiste "nel vigilare che non sia fatto del male agli uomini" (_La persona e il sacro_, Adelphi, Milano 2012, p. 47). E "viene fatto del male a un essere umano quando grida interiormente: 'Perché mi viene fatto del male?'".

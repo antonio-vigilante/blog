@@ -8,6 +8,8 @@ tags:
   - Giuseppe Cognetti
   - potere
 description: A margine di un libro di Giuseppe Cognetti.
+opere:
+  - cognetti2023
 ---
 
 _Un altro mondo è possibile?_ di Giuseppe Cognetti (Rubettino, Soveria Mannelli 2023) è una riflessione sulla possibilità di un nuovo umanesimo di quello che è uno dei pochissimi filosofi interculturali italiani. Un libro pieno di spunti interessanti, sul quale probabilmente tornerò. Intanto però una nota a margine su un tema che mi sta particolarmente a cuore.

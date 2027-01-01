@@ -6,6 +6,8 @@ tags:
   - Progettazione Didattica Condivisa
   - scuola
 description: Una intervista a "Orizzonte Scuola".
+opere:
+  - debartolomeis1973
 ---
 
  

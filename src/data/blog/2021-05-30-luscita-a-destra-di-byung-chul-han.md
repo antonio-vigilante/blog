@@ -8,6 +8,8 @@ tags:
   - recensioni
   - riti
 description: Una lettura di "La scomparsa dei riti".
+opere:
+  - han2021
 ---
 
 Non so quante volte, dopo aver chiuso un libro di Byung-Chul Han, mi sono detto: bene, ma come ne usciamo? Bene per modo di dire, perché se apprezzo la chiarezza del filosofo sudcoreano e ritengo che nelle sue analisi vi sia molto di vero, mi pare anche che si tratti, più che di un ritratto della società attuale, di una sua _caricatura_. Che come tutte le caricature può servire a individuare meglio i difetti di un volto, ma che come tutte le caricature è frutto di una accentuazione unilaterale, che non coglie le possibilità di bellezza che possono essere anche in un volto irregolare. C'è poi una questione metodologica. Byung-Chul Han ha la pretesa di parlare, nientemeno, della società contemporanea, ossia di un campo vastissimo; arriva d'un balzo, cioè, dove un sociologo onesto si arresta, e lo fa senza aver bisogno di alcun dato sociologico o statistico. Non è il solo a farlo, a dire il vero, e nella sociologia non mancano esempi di imprese simili, spesso suggestive e di grande successo; ma si tratta di semplificazioni di una realtà complessa e contraddittoria. Caricature, appunto. 

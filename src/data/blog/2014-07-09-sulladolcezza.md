@@ -4,6 +4,8 @@ pubDatetime: 2014-07-09
 description: "Nella storia del pensiero politico, l'abate di Saint-Pierre conta per il suo Progetto per rendere la pace perpetua in Europa (1712), che anticipa la più nota riflessione di Kant…"
 tags: 
   - "Charles-Irénée Castel de Saint-Pierre"
+opere:
+  - castel1740
 ---
 
   

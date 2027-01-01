@@ -4,6 +4,8 @@ pubDatetime: 2014-03-31
 description: "Scrive Tommaso da Celano nella Vita prima che Francesco d'Assisi raccoglieva ogni scritto che trovava, anche se di argomento profano…"
 tags: 
   - "Francesco d'Assisi"
+opere:
+  - celano1983
 ---
 
 Scrive Tommaso da Celano nella _Vita prima_ che Francesco d'Assisi raccoglieva ogni scritto che trovava, anche se di argomento profano, "riponendolo in luogo sacro o almeno decoroso, nel timore che vi si trovasse il nome del Signore, o qualcosa che lo riguardasse". Ed a chi gli chiedeva come mai conservasse con tale religioso rispetto anche i libri dei pagani,rispose: "Figlio mio, perché tutte le lettere possono comporre quel nome santissimo; d'altronde, ogni bene che si trova negli uomini, pagani o no, va riferito a Dio, fonte di qualsiasi bene" (Tommaso da Celano, _Vita Prima_, XXIX, 462-463, in Fonti Francescane, Edizioni Messaggero - Movimento francescano, Padova-Assisi 1983, p. 475).

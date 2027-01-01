@@ -8,6 +8,9 @@ tags:
   - comunismo
   - Lea Ypi
 description: Una lettura di "Libera" di Lea Ypi.
+opere:
+  - kubin2020
+  - ypi2022
 ---
 
 Accade non di rado che la successione delle nostre letture, apparentemente casuale, sveli invece una sua logica e suggerisca un’interpretazione. Mi è capitato di leggere _Libera. Diventare grandi alla fine della storia_ (Feltrinelli, Milano 2022) di Lea Ypi (titolo originale: _Free: Coming of Age at the End of History)_ dopo _L’altra parte_ di Alfred Kubin e di accorgermi che, nonostante siano due opere separate da più di un secolo e che non potrebbero essere più diverse per lo stile, raccontano forse una stessa storia.

@@ -9,6 +9,9 @@ description: >
   Ho sottoposto a diverse IA un passo della traduzione del "De Rerum Natura" di Milo De Angelis.   
   La valutazione e ri-valutazione di Claude dice molto sui pregiudizi che sono dietro ogni nostra 
   valutazione, e da cui a quanto pare nemmeno le IA sono esenti. 
+opere:
+  - corsini2023
+  - pieron1963
 ---
 
 Sappiamo fin dagli studi di Henri Piéron[^1] negli anni Sessanta del secolo scorso che la valutazione di uno stesso compito scolastico da parte di docenti diversi può variare in modo notevole anche in discipline apparentemente meno esposte alla soggettività del docente, come la matematica.  

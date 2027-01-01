@@ -9,6 +9,9 @@ tags:
   - "Gli Stati Generali"
   - "Lev Tolstoj"
   - "Soren Kierkegaard"
+opere:
+  - kierkegaard1977
+  - tolstoj1894
 ---
 
 In un paese che è stato governato per quasi cinquant’anni da un partito legato alla Chiesa – e governato male: con la corruzione, le stragi, la collusione con la mafia – non sorprende che dei docenti finiscano nei guai per aver staccato il crocifisso dalle pareti dell’aula. Succede a Trieste, dove Davide Zotti, docente di filosofia al Liceo “Carducci”, ha rimosso il crocifisso perché offeso da alcune dichiarazioni del cardinale Ruini sugli omosessuali. E succede a Terni, dove Franco Coppoli, docente di italiano e storia presso un Istitito tecnico, ha staccato il crocifisso dalla sua aula per rivendicare la laicità ed inclusività della scuola. Il primo ha subito il provvedimento disciplinare della censura, il secondo è stato sospeso dall’insegnamento per un mese. 

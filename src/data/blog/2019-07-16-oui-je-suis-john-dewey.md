@@ -8,6 +8,8 @@ description: >
   Antonio Vigilante riprende e sviluppa il pensiero di Dewey, ma lo fa estremizzando in modo 
   superficiale, con una visione più rozza. Peccato che tutti i testi che Aldo Rizza ha letto non siano 
   miei, ma di John Dewey. Il quale, dunque, si trova ad essere più superficiale di sé stesso.  
+opere:
+  - rizza2016
 ---
 
 A chi scrive capita di controllare l'accoglienza dei propri libri, sia presso i lettori (quante copie vendute?) che presso gli addetti ai lavori. Ci si imbatte così in citazioni, riprese, qualche elogio e qualche critica. Se sensata, la critica fa anche più piacere dell'elogio, perché vuol dire che le cose scritte non sono banali e danno da pensare. Una cosa meno frequente, per fortuna, è che qualcuno ti critichi, anche aspramente, ma prendendoti per un altro. E che altro!  

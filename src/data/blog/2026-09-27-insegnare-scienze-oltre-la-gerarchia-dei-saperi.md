@@ -8,6 +8,10 @@ tags:
   - scuola
 description: >
    In uno dei pochi passi pedagogicamente apprezzabili delle Indicazioni Nazionali per il primo ciclo 2025 si legge che “l’approccio laboratoriale, inteso come trasformazione dell’aula in un vero e proprio ‘laboratorio di idee’”, rappresenta una risorsa strategica “per perseguire l’obiettivo di formare cittadini in grado di leggere e orientarsi nella complessità e di progettare il futuro”. Le discipline STEM, l’insegnamento laboratoriale, la formazione alla cittadinanza. Sono i tre punti intorno ai quali gira *L’ora di scienza. Cultura scientifica a scuola per lo sviluppo della persona* (Calì e Fiorentini, 2026), una raccolta di studi che fa il punto sull’educazione scientifica partendo dall’esperienza del CIDI e dei Laboratori del Sapere Scientifico.
+opere:
+  - cali2026
+  - dewey1972
+  - hui2021
 ---
 
 In uno dei pochi passi pedagogicamente apprezzabili delle Indicazioni Nazionali per il primo ciclo 2025 si legge che “l’approccio laboratoriale, inteso come trasformazione dell’aula in un vero e proprio ‘laboratorio di idee’”, rappresenta una risorsa strategica “per perseguire l’obiettivo di formare cittadini in grado di leggere e orientarsi nella complessità e di progettare il futuro”. Le discipline STEM, l’insegnamento laboratoriale, la formazione alla cittadinanza. Sono i tre punti intorno ai quali gira *L’ora di scienza. Cultura scientifica a scuola per lo sviluppo della persona* (Calì e Fiorentini, 2026), una raccolta di studi che fa il punto sull’educazione scientifica partendo dall’esperienza del CIDI e dei Laboratori del Sapere Scientifico.

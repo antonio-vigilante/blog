@@ -6,6 +6,8 @@ tags:
   - "Aldo Capitini"
   - "nonviolenza"
   - "Raimon Panikkar"
+opere:
+  - panikkar2003
 ---
 
 Per Panikkar, l'essere è quello che è, e non c'è nulla da dire. Non esiste un _altro_ essere, in base al quale criticare _questo_ essere. "Ciò che _deve essere_ è, dunque, subordinato a ciò che _è_" [^1]. Questo essere che è come deve essere è qualcosa che trascende le distinzioni ordinarie di bene e male. E tuttavia fonda la pace. Pace è "un benessere (star bene) nell'Essere" [^2].

@@ -10,6 +10,8 @@ description: >
   In occasione della consegna dei diplomi di licenza tre normaliste, Virginia Magnaghi,
   Valeria Spacciante e Virginia Grossi, hanno letto un testo che è una denuncia della deriva
   non solo della Normale di Pisa, ma dell’intero sistema universitario italiano. 
+opere:
+  - capitini2018
 ---
 
 In occasione della consegna dei diplomi di licenza tre normaliste, Virginia Magnaghi, Valeria Spacciante e Virginia Grossi, hanno letto un testo che è una denuncia della deriva non solo della Normale di Pisa, ma dell’intero sistema universitario italiano ([qui](https://www.roars.it/online/il-malessere-e-la-retorica-delleccellenza-nelluniversita-neoliberale/) il testo, [qui](https://www.youtube.com/watch?v=QFLMT_55FaQ&t=150s) il video della lettura). Un testo che non commento, perché ho davvero poco da aggiungere. Mi piace invece dire due o tre cose sulla replica che un altro ex normalista, Claudio Giunta, ha scritto per [_il Post_](https://www.ilpost.it/2021/07/28/non-sono-in-credito/?utm_medium=social&utm_source=facebook&utm_campaign=lancio&fbclid=IwAR1vG0wEt1bqabm5J3sG4xH3DP2U0b5bpf5hJjiBv5mikuS4ImeQeheouY0).

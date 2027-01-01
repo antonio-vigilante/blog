@@ -10,6 +10,8 @@ description: >
   Come può un uomo convinto che la vita sia una, che tutti gli esseri viventi siano presi in un
   ciclo di rinascite, che sia bene non uccidere altri esseri viventi per sopravvivere,
   progettare e portare a compimento il genocidio di un popolo intero?
+opere:
+  - hitler2000
 ---
 
 _Anni fa la lettura del bellissimo_ The bloodless revolution _di Tristam Stuart mi offrì una prospettiva inedita sul vegetarianesimo di Hitler (ma dovrei dire: sull'hitlerismo in generale). Sono tornato sul tema, leggendomi le_ Conversazioni a tavola _di Hitler, per aprire una finestra in un libro che sto scrivendo sul Diavolo e la violenza cristiana._

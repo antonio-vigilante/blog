@@ -13,6 +13,11 @@ description: >
    Socratic Club di Oxford con la filosofa Elizabeth Anscombe, allieva di Ludwig Wittgenstein, e le prese di santa ragione. Non smise  
    di occuparsi di cristianesimo, ma con toni meno battaglieri; dopo la morte per cancro della moglie, la scrittrice Joy Davidman, 
    scrisse "A Grief Observed" ("Diario di un dolore"), un libro pieno di dubbi in cui si affaccia perfino l'idea di un Dio malvagio.
+opere:
+  - lewis2001
+  - lewis2026
+  - manu1996
+  - confucio2006
 ---
 
 Meglio conosciuto per *Le cronache di Narnia*, uno dei maggiori successi letterari del Novecento, C.S. Lewis è stato negli anni Quaranta anche un apologeta di primo piano del cristianesimo nel mondo anglosassone, il difensore dei valori della fede contro il progredire della civiltà moderna. Una carriera pubblica che ebbe una battuta di arresto nel 1948, quando si trovò a dibattere al Socratic Club di Oxford con la filosofa Elizabeth Anscombe, allieva di Ludwig Wittgenstein, e le prese di santa ragione. Non smise di occuparsi di cristianesimo, ma con toni meno battaglieri; dopo la morte per cancro della moglie, la scrittrice Joy Davidman, scrisse *A Grief Observed* (*Diario di un dolore*), un libro pieno di dubbi in cui si affaccia perfino l'idea di un Dio malvagio.

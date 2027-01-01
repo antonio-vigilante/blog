@@ -7,6 +7,8 @@ tags:
   - "Leonardo Caffo"
 description: >
   Leonardo Caffo e una falsa citazione dal "Tao Te Ching".
+opere:
+  - kieffer1997
 ---
 
 _Fragile umanità. Il postumano contemporaneo_ (Einaudi) è l'ultimo libro di Leonardo Caffo, un giovane filosofo che è considerato tra i principali riferimenti filosofici dell'antispecismo italiano. Mi riprometto di scriverne con calma, ma intanto mi preme buttare giù una considerazione a margine.  

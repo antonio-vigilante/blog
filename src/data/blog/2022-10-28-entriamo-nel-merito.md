@@ -6,6 +6,8 @@ tags:
   - merito
   - scuola
 description: Cosa vuol dire realmente parlare di merito a scuola.
+opere:
+  - mozi2010
 ---
 
 Con ogni probabilità nessuno, nella storia del pensiero mondiale, ha affermato il principio del merito con più convinzione del filosofo cinese Mozi. “Nell’amministrare il governo, — si legge nell’opera a lui attribuita — gli antichi re-saggi collocavano in alto le persone moralmente eccellenti ed esaltavano i virtuosi. Se capace, anche un contadino o un artigiano sarebbe stato assunto con un alto rango, remunerato con emolumenti liberali, incaricato di importanti incarichi e autorizzato a emanare ordini definitivi” (Mozi, _The Mozi. A complete translation_ , translated and annotated by Ian Johnston, The Chinese University of Hong Kong, Hong Kong 2010, 8). La meritocrazia era la via sicura per ottenere uno Stato solido, in grado di favorire il bene del popolo, mentre erano ben evidenti i mali derivanti dalla logica del nepotismo e dalla concentrazione del potere e della ricchezza in clan ristretti.

@@ -6,6 +6,8 @@ tags:
   - Bernardo Zannoni
   - recensioni
 description: 'A proposito di "I miei stupidi intenti".'
+opere:
+  - zannoni2021
 ---
 
 Una faina. La vita di una faina. Un romanzo sulla vita di una faina. E non un romanzo qualsiasi: un romanzo che ha vinto il Campiello.

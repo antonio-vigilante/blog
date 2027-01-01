@@ -7,6 +7,9 @@ tags:
   - "buddhismo"
   - "cristianesimo"
   - "Michele Illiceto"
+opere:
+  - illiceto2015
+  - paoli2012
 ---
 
 Solo il grande dolore, scriveva Nietzsche ne _La gaia scienza_, "costringe noi filosofi a discendere nelle estreme profondità di noi stessi e a sbarazzarci di ogni fiducia, d'ogni bontà, d'ogni infingimento, d'ogni mansuetudine, d'ogni via di mezzo, di tutto ciò in cui forse una volta abbiamo riposto la nostra umanità" (Prefazione alla seconda edizione, 3, trad. F. Desideri). E' una delle possibilità del dolore, che può avere anche una funzione igienica, se quella che abbatte era una finta bontà, se l'umanità era riposta in qualche fragile finzione borghese. Ma nella profondità nella quale il dolore ci ricaccia c'è la possibilità di conquistare una positività più alta, una umanità più vera, una bontà più solida. Sotto i colpi del dolore, si subisce un processo più o meno completo e radicale di disidentificazione; ci si distanzia, per così dire, da sé stessi; ci si abitua all'idea della morte, ossia della perdita di sé. E' questa disidentificazione che può aprire una visione più ampia e gettare le basi d'una più solida vita morale: poiché purifica il bene da ogni venatura egoistica. Il dolore trascina in quella dimensione transpersonale nella quale soltanto, per Simone Weil, è davvero possibile il bene.\[read more\]

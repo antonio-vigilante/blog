@@ -11,11 +11,17 @@ tags:
 description: >
    A proposito di "Contro la scuola neoliberale. Tecniche di resistenza per docenti" (a 
    cura di Mimmo Cangiano, nottetempo, Milano 2026).
+opere:
+  - biesta2023
+  - boltanski2022
+  - cangiano2026
+  - vigilante2024
+  - vigilante2026
 ---
 
 [PDF/DOI: 10.5281/zenodo.18456920](https://zenodo.org/records/18456920)
 
-*Contro la scuola neoliberale. Tecniche di resistenza per docenti* (a cura di Mimmo Cangiano, nottetempo, Roma 2026) è un libro che non dice nulla di nuovo,  ma tira le fila di un discorso sulla scuola che merita attenzione portandolo in piena luce, e per questo è utile. 
+*Contro la scuola neoliberale. Tecniche di resistenza per docenti* (a cura di Mimmo Cangiano, nottetempo, Milano 2026) è un libro che non dice nulla di nuovo,  ma tira le fila di un discorso sulla scuola che merita attenzione portandolo in piena luce, e per questo è utile. 
 
 I lettori che, fidandosi del sottotitolo, vi cercheranno *tecniche di resistenza* resteranno delusi: non c'è nulla di tutto questo. C'è invece la denuncia delle diverse derive - *neoliberali*, appunto - della scuola degli ultimi anni, all'interno di una cornice che è più consolatoria che realmente critica.
 

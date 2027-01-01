@@ -5,6 +5,9 @@ description: "Nel suo ultimo libro tradotto in italiano, Evento (Utet, Torino 20
 tags: 
   - "buddhismo"
   - "Slavoj Žižek"
+opere:
+  - zizek2005
+  - zizek2014
 ---
 
 Nel suo ultimo libro tradotto in italiano, _Evento_ (Utet, Torino 2014), Slavoj Žižek ripropone la tesi, già presentata in _Credere_ (Meltemi, Roma 2005) del Buddhismo come "perfetto supplemento ideologico del capitalismo" (p. 75). Il mondo, spiega, va troppo veloce, ed è difficile tenersi al passo. "Il ricorso al Taoismo o al Buddismo offre una via d'uscita da questa difficile situazione, più efficace di un disperato rifugiarsi nelle vecchie tradizioni: anziché cercare di fronteggiare il ritmo accelerato del progresso tecnologico e dei mutamenti sociali, si dovrebbe piuttosto rinunciare allo sforzo di mantenere il controllo su ciò che accade, rigettandolo come espressione della moderna logica di dominazione" (_ibidem_). La meditazione buddhista è il modo migliore per vivere nel mondo capitalistico salvaguardando la salute mentale (ivi, p. 76).

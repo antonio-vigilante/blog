@@ -4,6 +4,8 @@ pubDatetime: 2014-06-24
 description: "Da qualche anno nella mia pratica di insegnamento (ossia: nella mia pratica didattica ed educativa) faccio uso della maieutica reciproca di Danilo Dolci…"
 tags: 
   - "scuola"
+opere:
+  - aubert2013
 ---
 
 Da qualche anno nella mia pratica di insegnamento (ossia: nella mia pratica _didattica_ ed _educativa_) faccio uso della _maieutica reciproca_ di Danilo Dolci. In concreto, vuol dire che appena possibile metto le sedie in cerchio e pongo ai miei studenti un tema di cui discutere (spesso lo propongono loro). Le regole semplici della maieutica reciproca vogliono che il conduttore del seminario favorisca la discussione senza assolutamente imporre il proprio punto di vista, o orientarla in una direzione a lui gradita. E' questa, mi pare, la più grande difficoltà della maieutica reciproca a scuola. Essa richiede una ridefinizione del ruolo del docente. Abituato da sempre a far lezione, deve ora ridursi, farsi da parte: far parlare gli studenti. Non moralizzare, non giudicare. Se sente cose mal argomentate, può invitare ad argomentare meglio; se sente elogiare la mafia, può invitare a spiegare meglio perché la mafia è una cosa buona: ma senza emettere giudizi o condanne.

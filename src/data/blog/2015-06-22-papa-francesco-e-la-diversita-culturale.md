@@ -6,6 +6,10 @@ tags:
   - "cattolicesimo"
   - "Papa Francesco"
   - "Gli Stati Generali"
+opere:
+  - francesco2015
+  - stannard1992
+  - todorov1992
 ---
 
 [![](/images/debry.jpg)](http://3.bp.blogspot.com/-sxf2Jwe8kNA/VYfhpsDguHI/AAAAAAAAAyA/92qoFfqGU6o/s1600/debry.jpg)

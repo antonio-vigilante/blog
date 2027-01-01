@@ -8,6 +8,9 @@ tags:
   - "Gianrico Carofiglio"
   - "recensioni"
 description: A proposito di "Elogio dell’ignoranza e dell’errore" di Gianrico Carofiglio. E del nostro provincialismo. 
+opere:
+  - plutarco2017
+  - confucio2006
 ---
 
 	

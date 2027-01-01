@@ -11,6 +11,8 @@ description: >
   utenti e che per questo attivano processi di costante auto-valutazione ai fini del 
   miglioramento. Di fatto, le scuole sono sistemi che più che autovalutarsi si 
   autogiustificano ed autoassolvono.
+opere:
+  - graeber2018
 ---
 
 Consentitemi di scusarmi subito per il titolo inelegante. E di spiegare. La parola _stronzata_ traduce l’inglese _bullshit_; chiedendomi se l’insegnamento sia una stronzata mi riferisco alla analisi fatta dall’antropologo **David Graeber** dei _bullshit jobs_ [^1]: i **lavori-stronzata**, appunto. Chi fa un lavoro-stronzata — nell’edizione italiana del libro di Graeber si traduce pudicamente “lavori del cavolo” — se ne accorge, non c’è bisogno che giunga un antropologo a dirglielo: perché la prima caratteristica di un lavoro-stronzata è che il lavoratore torna a casa, la sera, e sente di non aver dato nessun contributo alla società. È evidente che il lavoro dello spazzino, dell’idraulico, dell’operaio, del benzinaio non sono stronzate. Ognuno di loro può essere sicuro di aver dato il suo piccolo contributo alla società, anche se la società non sembra riconoscerlo granché. In molti altri casi non è così facile raggiungere questa sicurezza. Graeber si sofferma sulla figura dei barracaselle (_box tickers_), “quei dipendenti che esistono solo o principalmente per consentire a un’organizzazione di affremare che sta facendo qualcosa che in realtà non sta facendo”. Un barracaselle è una persona che compila schede, stila rapporti, riempie carte che nessuno userà mai, che sono nulla più che adempimenti formali.

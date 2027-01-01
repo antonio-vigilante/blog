@@ -8,6 +8,9 @@ tags:
   - "Paolo Godani"
   - "recensioni"
 description: Una lettura di "Tratti" di Paolo Godani.
+opere:
+  - godani2020
+  - milinda1969
 ---
 
 Il re greco Menandro, che regnò nel secondo secolo a.C. su un territorio che comprendeva l’India del nord e l’attuale Pakistan, fu con ogni probabilità uno dei primi occidentali convertiti al buddhismo, grazie ai lunghi dialoghi con un saggio buddhista, Nagasena, registrati in uno dei testi più importanti del buddhismo antico, il _Milindapañha_ (Milinda è il nome greco del re). 

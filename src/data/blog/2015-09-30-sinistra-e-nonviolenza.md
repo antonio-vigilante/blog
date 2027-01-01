@@ -7,6 +7,10 @@ tags:
   - "nonviolenza"
   - "Pietro Ingrao"
   - "sinistra"
+opere:
+  - bosetti2001
+  - capitini1956
+  - lami1998
 ---
 
 _Dopo Arturo Paoli ci ha lasciati, anch'egli centenario, Pietro Ingrao. Lo incontrai nell'ormai lontano 2001, in una tavola rotonda in Campidoglio sul tema "Sinistra e nonviolenza" cui partecipò anche il compianto Tom Benetollo. Ricordo che Ingrao parlò a lungo di Capitini, e delle riserve che suscitava il suo vegetarianesimo. "Con Paolo Solari andammo ad Assisi. C’era anche Capitini. Io e Solari, a tavola, ci demmo  i gomiti perché Capitini era vegetariano. Non capivamo come anche quello fosse un suo modo di praticare la nonviolenza". Ed ammetteva: "Rispetto al messaggio di Capitini, noi abbiamo camminato su una strada diametralmente opposta che ci ha condotto alla rivalutazione della grande guerra di massa. Una guerra non più difensiva, come vorrebbe l’articolo 11 della nostra costituzione, né di necessità ma ‘bene in sé’"._ _Io mi portai una decina di pagine di appunti, ma il mio intervento durò non più di un quarto d'ora, e dissi un terzo delle cose che avrei voluto dire. Mentre parlavo un ragazzo sudamericano in prima fila - la sala del Carroccio in Campidoglio era gremita di giovani: molti ragazzi erano seduti a terra - aveva gli occhi chiusi. Pensai che dormisse o fosse annoiato. Alla fine dell'incontro, invece, venne a parlarmi del Sudamerica, e delle dinamiche di potere e di dominio: e del bisogno di cambiarle._ _Quelli che seguono sono gli appunti di allora._<!--more-->

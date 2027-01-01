@@ -5,6 +5,9 @@ pubDatetime: 2023-01-01
 tags: 
   - scuola
 description: A proposito di "Scuola e politica negli Stati Uniti 1980-2020" di Andrea Mariuzzo.
+opere:
+  - mariuzzo2022
+  - mastrocola2011
 ---
 
 Sarebbe bello se sulla porta di ogni aula scolastica ci fosse scritto “Qui nessuno viene lasciato indietro”. Mi sembra una sintesi di quello che deve – e che può, mi piace sperare – essere una scuola perfino più efficace dell’_I care_ di Barbiana. Purtroppo non basta una formula suggestiva per trasformare _realmente_ la scuola. _No Child Left Behind_ (Nessun bambino lasciato indietro) è, come è noto, il nome dell’atto del 2001 dell’amministrazione Bush jr con il compiuto dichiarato, appunto, di conciliare uguali opportunità ed elevati standard scolastici. E che invece, come mostra Andrea Mariuzzo nel recente e utilissimo _Scuola e politica negli Stati Uniti 1980-2020_ (Morcelliana, Brescia 2022), di bambini ne ha lasciati indietro parecchi. E, come è facile immaginare, a restare indietro sono stati quelli socialmente fragili.

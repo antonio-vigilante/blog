@@ -9,6 +9,8 @@ description: >
   Un libro che nasce da un lungo confronto con docenti, studenti, genitori, persone che si occupano a 
   vario titolo di educazione, e che vorrebbe essere, con le sue tesi, il testo di riferimento di un 
   movimento di cambiamento dal basso della scuola.
+opere:
+  - vigilante2018
 ---
 
 Insegno ormai da circa vent’anni. Quando ho cominciato ad insegnare nelle aule c’erano solo le lavagne di ardesia, i computer erano solo in aula informatica ed i registri erano rigorosamente cartacei. Oggi in ogni aula ho il computer e la lavagna elettronica. Per il resto, mi pare che non sia cambiato granché. Dopo vent’anni, continuo a vedere la scuola con lo sguardo perplesso di quando facevo supplenze di italiano alla “Foscolo” o al “Rosati” di Foggia. La scuola continua a sembrarmi una istituzione fondata su basi profondamente errate, che occorre ripensare da capo, con il coraggio delle grandi decisioni – o della disperazione. E giorno dopo giorno cerco di affrontare il problema di darle qualche senso in una società nella quale è sempre più facile fare a meno della scuola.

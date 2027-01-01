@@ -5,6 +5,8 @@ description: >
   Nell'ottobre del 1885 Ramakrishna è a letto, tormentato (per quanto può esserlo un santo, s'intende) dalla malattia - un cancro alla gola - che l'anno seguente lo condurrà alla morte. Circondato dalle premure dei discepoli, è affidato alle cure del dottor Mahendralal Sarkar, un luminare dell'omeopatia fondatore della Indian Association for the Cultivation of Science. Il medico non riesce a nascondere un certo fastidio per l'adorazione che i suoi discepoli hanno per Ramakrishna. Rivolto a uno di loro, afferma: "Fate qualsiasi cosa, ma vi prego di non adorarLo come Dio. Facendo così, voi state semplicemente rovinando questo sant'uomo!". 
 tags: 
   - "ramakrishna"
+opere:
+  - mahasaya1993
 ---
 
 Nell'ottobre del 1885 Ramakrishna è a letto, tormentato (per quanto può esserlo un santo, s'intende) dalla malattia - un cancro alla gola - che l'anno seguente lo condurrà alla morte. Circondato dalle premure dei discepoli, è affidato alle cure del dottor Mahendralal Sarkar, un luminare dell'omeopatia fondatore della Indian Association for the Cultivation of Science. Il medico non riesce a nascondere un certo fastidio per l'adorazione che i suoi discepoli hanno per Ramakrishna. Rivolto a uno di loro, afferma: "Fate qualsiasi cosa, ma vi prego di non adorarLo come Dio. Facendo così, voi state semplicemente rovinando questo sant'uomo!". Ed al discepolo che risponde che no, per lui è impossibile non adorare chi gli ha permesso di sfuggire allo scetticismo, replica:

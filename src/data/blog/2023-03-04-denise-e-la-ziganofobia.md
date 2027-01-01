@@ -7,6 +7,8 @@ tags:
   - Rom
 description: "Denisa e Denise sono due nomi molto simili. Questa è un'evidenza. I Rom rubano i bambini. Anche questa è un'evidenza. Sulla base di queste due evidenze gli inquirenti 
   che indagano sulla scomparsa di Denise Pipitone stanno seguendo da anni la pista rom."
+opere:
+  - tosicambini2008
 ---
 
 Denisa e Denise sono due nomi molto simili. Questa è un'evidenza. I Rom rubano i bambini. Anche questa è un'evidenza. Sulla base di queste due evidenze gli inquirenti che indagano sulla scomparsa di Denise Pipitone stanno seguendo da anni la _pista rom_.

@@ -8,6 +8,8 @@ tags:
   - Christian Raimo
   - Aldo Capitini
 description: "Durante il fascismo Aldo Capitini perse il posto di segretario alla Normale di Pisa e finì in galera, alle Murate di Firenze, in quanto teorico, insieme a Guido Calogero, del Movimento liberalsocialista. Dopo la fine del fascismo gli capitò, in corso Vannucci nella sua Perugia, di assistere a questa scena: dei poliziotti portavano in Questura un picchiatore fascista, dei più feroci; e degli antifascisti gli si gettarono addosso, lo isolarono e lo picchiarono. E non rimase a guardare, ma intervenne per pregare gli antifascisti di smetterla. Il risultato fu che venne preso lui stesso per fascista e ricevette la sua porzione di percosse..."
+opere:
+  - moscati2023
 ---
 
 Durante il fascismo Aldo Capitini perse il posto di segretario alla Normale di Pisa e finì in galera, alle Murate di Firenze, in quanto teorico, insieme a Guido Calogero, del Movimento liberalsocialista. Dopo la fine del fascismo gli capitò, in corso Vannucci nella sua Perugia, di assistere a questa scena: dei poliziotti portavano in Questura un picchiatore fascista, dei più feroci; e degli antifascisti gli si gettarono addosso, lo isolarono e lo picchiarono. E non rimase a guardare, ma intervenne per pregare gli antifascisti di smetterla. Il risultato fu che venne preso lui stesso per fascista e ricevette la sua porzione di percosse.

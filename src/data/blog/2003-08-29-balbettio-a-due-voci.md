@@ -6,6 +6,10 @@ tags:
   - vollkommenheit
 description: >
    Hurtaly : Parli della violenza nella Bibbia. Tratti un tema che mi sta molto a cuore, e lo fai con la solita onestà. La lettura della Bibbia -l'incontro con la...
+opere:
+  - chuangtzu1998
+  - eckhart1997
+  - rilke1988
 ---
 
 **Hurtaly**: Parli della violenza nella Bibbia. Tratti un tema che mi sta molto a cuore, e lo fai con la solita onestà. La lettura della Bibbia -l'incontro con la violenza biblica- ha influito molto, nell'adolescenza, nel far nascere in me inquietudini non ancora risolte. Ne ho parlato con molti credenti: ho chiesto loro perché, ad esempio, Mosè  ordina di massacrare donne e bambini, che i comandanti del suo esercito volevano risparmiare (Numeri, 31, 13-20). Ho visto imbarazzo, acrobazie ermeneutiche, spesso arroganza.  
